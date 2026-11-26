@@ -1006,3 +1006,6 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 .dd-note{margin:14px 0 0;padding:10px 12px;border:1px dashed rgba(61,71,51,.45);border-radius:10px;font-size:13px;font-weight:600;color:var(--ol);text-align:center}
 .dd-full{display:block;margin-top:16px;text-align:center;font-size:14px;font-weight:600;color:var(--ol);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:560px){.dd-phone{width:100%;height:100dvh;border-radius:0;box-shadow:none}}
+/* crop fixes 27.11: service cards 4:5 so vertical frames are not cut */
+.scards .sc-img{aspect-ratio:4/5}
+.scards .sc-img img,.scards .sc-img video{width:100%;height:100%;object-fit:cover;display:block}

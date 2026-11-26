@@ -188,10 +188,14 @@ button{font:inherit;color:inherit}
 .batch{flex-wrap:wrap}
 .batch-btns{display:flex;flex-wrap:wrap;gap:8px;width:100%;padding-left:24px}
 .batch-btns .batch-go{margin-left:0}
-.chatfab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:58;display:flex;align-items:center;gap:8px;background:var(--flour);color:var(--crust);border:1px solid var(--line);border-radius:99px;padding:8px 8px 8px 16px;box-shadow:0 14px 34px -12px rgba(0,0,0,.35);font:600 14px/1 var(--f-body)}
-.chatfab a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--anor);color:var(--anor-ink);text-decoration:none}
-.chatfab a svg{width:20px;height:20px;fill:currentColor}
-@media (max-width:760px){.chatfab{bottom:calc(84px + env(safe-area-inset-bottom,0px));right:16px;padding:6px 6px 6px 12px;font-size:13px}.chatfab a{width:38px;height:38px}}
+.hchat{display:flex;align-items:center;gap:8px;margin-left:auto;font:600 13px/1 var(--f-body);color:var(--bark)}
+.hchat span{margin-right:4px;white-space:nowrap}
+.hchat a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--flour);color:var(--anor);text-decoration:none;transition:background .2s,color .2s}
+.hchat a:hover{background:var(--anor);color:var(--anor-ink)}
+.hchat a svg{width:18px;height:18px;fill:currentColor}
+header .hchat + .hcart{margin-left:6px}
+@media (max-width:760px){header nav{display:none}}
+@media (max-width:380px){.hchat span{display:none}}
 .ci-img{grid-area:img;width:56px;height:56px;border-radius:10px;object-fit:cover;background:#e4d9c6;display:grid;place-items:center;font-size:24px}
 .co .co-items li{grid-template-columns:56px minmax(0,1fr) auto;grid-template-areas:"img t x" "img q s"}
 .chat-note{margin:0;font-size:12px;color:var(--bark);width:100%}
@@ -305,6 +309,7 @@ body.co-lock{overflow:hidden}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Dil, в начало">Dil<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></a>
     <nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#cakes">Торты</a><a href="#place">Кофейня</a></nav>
+    <div class="hchat" role="group" aria-label="Есть вопрос по заказу?"><span>Есть вопрос?</span><a data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener" aria-label="Задать вопрос в WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a><a data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener" aria-label="Задать вопрос в Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.5 1.9 12c-1-.3-1-1 .2-1.5L20.6 3.4c.9-.3 1.6.2 1.3 1.2z"/></svg></a></div>
     <button type="button" class="btn fill hcart" data-open-cart>Корзина <span class="hc-n" data-cart-count hidden>0</span></button>
   </div>
 </header>
@@ -317,7 +322,7 @@ body.co-lock{overflow:hidden}
       <h1>Французская выпечка <em>с таджикским сердцем</em></h1>
       <p class="lead">Круассаны на сливочном масле, тарты и торты с фисташкой, инжиром, гранатом и горным мёдом. Печём каждое утро.</p>
       <div class="ctas"><a class="btn fill" href="#cakes">Заказать торт</a><a class="btn ghost" href="#menu">Смотреть меню</a></div>
-      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 21:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
+      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 20:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
     </div>
   </section>
 
@@ -330,7 +335,7 @@ body.co-lock{overflow:hidden}
         <p>Всё испекли сегодня утром. Цены в сомони. Добавьте в корзину и заберите с собой или закажите доставку.</p>
       </div>
       <div class="menu">
-        <article class="dish"><img src="img/croissant_plain.jpg" alt="Круассаны на сливочном масле" decoding="async"><div class="row"><h3>Круассан</h3><span class="price">14 смн</span></div><p>На сливочном масле 82%. Приготовим к нужному времени, заберите горячим.</p><div class="add" data-id="cro"></div></article>
+        <article class="dish"><img src="img/croissant_plain2.jpg" alt="Круассаны на сливочном масле" decoding="async" style="object-position:50% 88%"><div class="row"><h3>Круассан</h3><span class="price">14 смн</span></div><p>На сливочном масле 82%. Приготовим к нужному времени, заберите горячим.</p><div class="add" data-id="cro"></div></article>
         <article class="dish"><img src="img/croissant.jpg" alt="Круассан с фисташковым кремом" decoding="async"><div class="row"><h3>Фисташковый круассан</h3><span class="price">24 смн</span></div><p>Ламинированное тесто, 27 слоёв, крем из иранской фисташки.</p><div class="add" data-id="pist"></div></article>
         <article class="dish"><img src="img/figtart.jpg" alt="Тарт со свежим инжиром" decoding="async"><div class="row"><h3>Тарт с инжиром</h3><span class="price">32 смн</span></div><p>Миндальный крем, свежий инжир, горный мёд и фисташка.</p><div class="add" data-id="fig"></div></article>
         <article class="dish"><img src="img/medovik.jpg" alt="Кусок медовика с грецким орехом" decoding="async"><div class="row"><h3>Медовик с орехом</h3><span class="price">28 смн</span></div><p>Восемь коржей на горном мёде, сметанный крем, грецкий орех.</p><div class="add" data-id="med"></div></article>
@@ -378,7 +383,7 @@ body.co-lock{overflow:hidden}
         <figcaption>
           <h2 id="placeT">Кофейня при кондитерской</h2>
           <div><h4>Адрес</h4><p>Душанбе, проспект Рудаки<br>напротив парка</p></div>
-          <div class="hours"><h4>Часы</h4><p>Ежедневно 7:00–22:00<br>Доставка 8:00–21:00</p></div>
+          <div class="hours"><h4>Часы</h4><p>Ежедневно 8:00–21:00<br>Доставка 10:00–20:00</p></div>
           <div><h4>Телефон</h4><p>+992 00 000-00-00 <span class="demo-tag">демо</span></p></div>
           <div><h4>Есть вопрос по заказу?</h4><p class="qlinks"><a class="lnk" data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener">WhatsApp</a> · <a class="lnk" data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener">Telegram</a></p></div>
         </figcaption>
@@ -390,13 +395,8 @@ body.co-lock{overflow:hidden}
 <footer class="end">
   <div class="wrap">
     <p class="eyebrow">Ждём вас</p>
-    <h2>Заходите на кофе или закажите торт к празднику</h2>
-    <div class="ctas"><a class="btn fill" href="#cakes">Заказать торт</a><a class="btn ghost" href="#menu">Смотреть меню</a></div>
-    <div class="cols">
-      <div><h4>Адрес</h4><p>Душанбе, проспект Рудаки<br>напротив парка</p></div>
-      <div><h4>Часы</h4><p>Ежедневно 7:00–22:00<br>Доставка 8:00–21:00</p></div>
-      <div><h4>Телефон</h4><p>+992 00 000-00-00 <span class="demo-tag">демо</span><br><a class="lnk" data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener">WhatsApp</a> · <a class="lnk" data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener">Telegram</a></p></div>
-    </div>
+    <h2>Назовите время, и горячие круассаны будут ждать вас</h2>
+    <div class="ctas"><button type="button" class="btn fill" data-order-time>Забрать к нужному времени</button><a class="btn ghost" href="#cakes">Заказать торт</a></div>
     <p class="demo-note">Dil — сайт-концепт. Телефон демонстрационный, а кнопки WhatsApp и Telegram в демо открывают чат с MAHA Studio — так же они будут вести в чат кондитерской на настоящем сайте.</p>
   </div>
   <div class="giant" aria-hidden="true"><div class="wrap">Dil<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div></div>
@@ -404,7 +404,6 @@ body.co-lock{overflow:hidden}
 </footer>
 <button type="button" class="btn fill mbar" data-open-cart><span data-mbar-label>Корзина пуста · заказать</span></button>
 
-<div class="chatfab" role="group" aria-label="Есть вопрос по заказу?"><span>Есть вопрос?</span><a data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a><a data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.5 1.9 12c-1-.3-1-1 .2-1.5L20.6 3.4c.9-.3 1.6.2 1.3 1.2z"/></svg></a></div>
 <dialog class="co" id="checkout" aria-labelledby="coTitle">
   <div class="co-box">
     <div class="co-head">
@@ -431,7 +430,7 @@ body.co-lock{overflow:hidden}
         <fieldset class="co-f"><legend>Как получить</legend>
           <div class="co-seg" role="radiogroup"><label><input type="radio" name="how" value="pickup" checked><span>Самовывоз</span></label><label><input type="radio" name="how" value="delivery"><span>Доставка</span></label></div>
         </fieldset>
-        <div class="co-pickup" data-only="pickup"><p><b>Кондитерская Dil</b><br>Душанбе, проспект Рудаки, напротив парка<br>Ежедневно 7:00–22:00</p></div>
+        <div class="co-pickup" data-only="pickup"><p><b>Кондитерская Dil</b><br>Душанбе, проспект Рудаки, напротив парка<br>Ежедневно 8:00–21:00</p></div>
         <fieldset class="co-f"><legend>Дата</legend><div class="co-chips" data-dates></div><p class="co-hint" data-cake-note hidden>Торты готовим за 48 часов, поэтому ближайшие даты для торта недоступны.</p></fieldset>
         <fieldset class="co-f"><legend data-time-legend>Время</legend><div class="co-chips" data-times></div></fieldset>
         <fieldset class="co-f"><legend>Контакты для заказа</legend>
@@ -491,13 +490,13 @@ body.co-lock{overflow:hidden}
 
 <script>
 (function(){
-  // next croissant batch: every hour on the hour, 8:00–21:00 Dushanbe time (UTC+5)
+  // next croissant batch: every hour on the hour, 8:00–20:00 Dushanbe time (UTC+5)
   var el=document.getElementById('nextBatch');
   function upd(){
     var now=new Date(), h=(now.getUTCHours()+5)%24, m=now.getUTCMinutes();
     var next = m===0 ? h : h+1;
     if(h<8) el.textContent='Первые круассаны — в 8:00';
-    else if(next>21) el.textContent='Завтра первые круассаны — в 8:00';
+    else if(next>20) el.textContent='Завтра первые круассаны — в 8:00';
     else el.textContent='Свежие круассаны — в '+next+':00';
   }
   upd(); setInterval(upd,60000);
@@ -506,7 +505,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=4"></script>
+<script src="checkout.js?v=5"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){
