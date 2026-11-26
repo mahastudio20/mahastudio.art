@@ -215,6 +215,6 @@
   var d=document.querySelector('.dock'); if(!d) return;
   var h=document.querySelector('.hero .btns, .hero .ctas, .phero .btns') || document.querySelector('.hero, .phero');
   if(!h){ d.classList.add('on'); return; }
-  function upd(){ d.classList.toggle('on', h.getBoundingClientRect().bottom < 0); }
+  function upd(){ d.classList.add('on'); }
   addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
 })();

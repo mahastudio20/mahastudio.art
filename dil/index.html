@@ -186,6 +186,12 @@ button{font:inherit;color:inherit}
 .batch{flex-wrap:wrap}
 .batch-btns{display:flex;flex-wrap:wrap;gap:8px;width:100%;padding-left:24px}
 .batch-btns .batch-go{margin-left:0}
+/* 27.11: hero batch as a tidy grid, footer buttons equal on phones */
+.batch{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;row-gap:14px;align-items:center}
+.batch-btns{grid-column:1/-1;padding-left:0;display:grid;grid-template-columns:repeat(2,max-content);gap:8px}
+.batch-go{min-height:44px;padding:10px 16px;line-height:1.2;text-align:center}
+.batch-btns .batch-go:first-child{background:#E2C48F;color:var(--crust)}
+@media (max-width:560px){.batch{max-width:none}.batch-btns{grid-template-columns:minmax(0,1fr)}.batch-go{width:100%;white-space:normal}.end .ctas{display:grid;grid-template-columns:minmax(0,1fr)}.end .ctas .btn{justify-content:center;width:100%}}
 .hchat{display:flex;align-items:center;gap:8px;margin-left:auto;font:600 13px/1 var(--f-body);color:var(--bark)}
 .hchat span{margin-right:4px;white-space:nowrap}
 .hchat a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--flour);color:var(--anor);text-decoration:none;transition:background .2s,color .2s}
@@ -216,7 +222,7 @@ header .hchat + .hcart{margin-left:6px}
 /* contacts */
 .demo-tag{display:inline-block;font:700 10px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;border:1px dashed currentColor;border-radius:99px;padding:4px 8px;vertical-align:2px;opacity:.75}
 .qlinks button,.lnk{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:inherit;font-weight:600}
-.demo-note{margin:clamp(40px,6vw,64px) 0 0;padding-top:22px;border-top:1px solid rgba(241,237,227,.2);max-width:60ch;font-size:13px;line-height:1.6;color:rgba(241,237,227,.7)}
+.end .demo-note{margin:clamp(48px,7vw,72px) 0 0;padding-top:22px;border-top:1px solid rgba(241,237,227,.2);max-width:60ch;font-size:13px;line-height:1.6;color:rgba(241,237,227,.7)}
 /* dialog */
 .co{padding:0;border:0;margin:0 0 0 auto;width:min(480px,100%);max-width:100%;height:100dvh;max-height:100dvh;background:var(--dough);color:var(--crust)}
 .co::backdrop{background:rgba(22,20,16,.55);backdrop-filter:blur(3px)}
@@ -417,7 +423,7 @@ body.co-lock{overflow:hidden}
           <p class="co-sub">Добавьте выпечку из меню или попробуйте готовый демо-сценарий:</p>
         </div>
         <ul class="co-items" data-items></ul>
-        <div class="co-tot" data-subtotal-row hidden><span>Итого за товары</span><b data-subtotal></b></div><p class="co-hint co-next">Дальше выберете самовывоз или доставку, дату и ко скольки приготовить.</p>
+        <div class="co-tot" data-subtotal-row hidden><span>Итого за товары</span><b data-subtotal></b></div><p class="co-hint co-next">Дальше выберите самовывоз или доставку, дату и ко скольки приготовить.</p>
         <div class="co-scen"><p class="co-sub">Демо-сценарии</p><div class="co-scen-b"><button type="button" data-scen="pickup">4 круассана к 11:00</button><button type="button" data-scen="delivery">Доставка</button><button type="button" data-scen="cake">Торт с пожеланиями</button></div></div>
       </section>
 
@@ -467,10 +473,10 @@ body.co-lock{overflow:hidden}
         <div class="co-done">
           <p class="co-ok" aria-hidden="true">✓</p>
           <h3 data-done-title>Демо-заказ №104</h3>
+          <p class="co-demo">Демонстрация завершена. Деньги не списаны. Заказ не отправлен.</p>
           <p class="co-done-lead" data-done-lead></p>
           <dl class="co-dl" data-done-info></dl>
           <p class="co-hint" data-done-hint></p>
-          <p class="co-demo">Демо: деньги не списаны, заказ не отправлен</p>
         </div>
       </section>
 
@@ -501,7 +507,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=7"></script>
+<script src="checkout.js?v=10"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){
