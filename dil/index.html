@@ -186,6 +186,8 @@ button{font:inherit;color:inherit}
 @media (max-width:560px){.menu{grid-template-columns:minmax(0,1fr)}}
 .batch-go{margin-left:6px;border:1.5px solid #E2C48F;background:transparent;color:#E2C48F;border-radius:99px;padding:9px 14px;font:700 13px/1 var(--f-body);cursor:pointer;white-space:nowrap}
 .batch{flex-wrap:wrap}
+.batch-btns{display:flex;flex-wrap:wrap;gap:8px;width:100%;padding-left:24px}
+.batch-btns .batch-go{margin-left:0}
 .chatfab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:58;display:flex;align-items:center;gap:8px;background:var(--flour);color:var(--crust);border:1px solid var(--line);border-radius:99px;padding:8px 8px 8px 16px;box-shadow:0 14px 34px -12px rgba(0,0,0,.35);font:600 14px/1 var(--f-body)}
 .chatfab a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--anor);color:var(--anor-ink);text-decoration:none}
 .chatfab a svg{width:20px;height:20px;fill:currentColor}
@@ -315,7 +317,7 @@ body.co-lock{overflow:hidden}
       <h1>Французская выпечка <em>с таджикским сердцем</em></h1>
       <p class="lead">Круассаны на сливочном масле, тарты и торты с фисташкой, инжиром, гранатом и горным мёдом. Печём каждое утро.</p>
       <div class="ctas"><a class="btn fill" href="#cakes">Заказать торт</a><a class="btn ghost" href="#menu">Смотреть меню</a></div>
-      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 21:00</span></div><button type="button" class="batch-go" data-order-time>Заказать к времени</button></div>
+      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 21:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
     </div>
   </section>
 
@@ -504,7 +506,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=3"></script>
+<script src="checkout.js?v=4"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){

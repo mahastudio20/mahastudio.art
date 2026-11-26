@@ -224,6 +224,7 @@
     if((b=t.closest('[data-csize]'))){ cakeLine().cake.size=b.getAttribute('data-csize'); render(); renderBadges(); return; }
     if((b=t.closest('[data-cfill]'))){ cakeLine().cake.fill=b.getAttribute('data-cfill'); render(); return; }
     if((b=t.closest('[data-chat]'))){ b.href=chatLink(b.getAttribute('data-chat')); ev('dil_chat_'+b.getAttribute('data-chat')); return; }
+    if(t.closest('[data-order-delivery]')){ st.how='delivery'; var dh=nowDu().getHours(); st.day=dh>=17?1:0; st.time=''; open(cart.length?'recv':'cart'); if(!cart.length) toast('Добавьте выпечку из меню, а затем выберите время доставки. Доставка по Душанбе 8:00–21:00.'); return; }
     if(t.closest('[data-order-time]')){ if(!cart.length) cart=[{id:'cro',qty:1}]; st.how='pickup'; var nh=nowDu().getHours()+1; if(nh<8) nh=8; if(nh>21){ st.day=1; nh=8; } else st.day=0; st.time=nh+':00'; sync(); open('recv'); return; }
   });
   dlg.addEventListener('change',function(e){ if(e.target.name==='how'){ st.how=e.target.value; render(); } });
