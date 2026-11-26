@@ -188,3 +188,25 @@
     if(it==='update_site') ga('event','lead_update_site',p);
   },true);
 })();
+/* Dil order demo: menu -> cake -> message preview (no personal data, nothing is sent) */
+(function(){
+  var d=document.getElementById('dilDemo'); if(!d||!d.showModal) return;
+  var openers=document.querySelectorAll('[data-dil-demo]');
+  function font(){ if(document.getElementById('prataFont')) return; var l=document.createElement('link'); l.id='prataFont'; l.rel='stylesheet'; l.href='https://fonts.googleapis.com/css2?family=Prata&display=swap'; document.head.appendChild(l); }
+  function go(n){
+    d.querySelectorAll('.dd-step').forEach(function(s){ s.hidden = s.getAttribute('data-step')!==String(n); });
+    d.querySelectorAll('.dd-steps li').forEach(function(li,i){ li.classList.toggle('on', i===n-1); });
+    if(n===3){ d.querySelectorAll('.dd-group').forEach(function(g){ var k=g.getAttribute('data-k'), on=g.querySelector('[aria-pressed="true"]'), out=d.querySelector('[data-v="'+k+'"]'); if(out&&on) out.textContent=on.textContent; }); }
+    var ph=d.querySelector('.dd-phone'); if(ph) ph.scrollTop=0;
+    var h=d.querySelector('.dd-step[data-step="'+n+'"] h3'); if(h){ h.setAttribute('tabindex','-1'); h.focus({preventScroll:true}); }
+  }
+  openers.forEach(function(b){ b.addEventListener('click',function(){ font(); go(1); d.showModal(); document.body.classList.add('mm-lock'); if(window.gtag) gtag('event','dil_demo_open',{page_path:location.pathname}); }); });
+  d.addEventListener('close',function(){ document.body.classList.remove('mm-lock'); });
+  d.addEventListener('click',function(e){
+    var t=e.target;
+    if(t===d){ d.close(); return; }
+    var c=t.closest('[data-dd-close]'); if(c){ d.close(); return; }
+    var g=t.closest('[data-dd-go]'); if(g){ go(+g.getAttribute('data-dd-go')); if(g.getAttribute('data-dd-go')==='3' && window.gtag) gtag('event','dil_demo_preview',{page_path:location.pathname}); return; }
+    var chip=t.closest('.dd-chips button'); if(chip){ chip.parentNode.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x===chip?'true':'false'); }); }
+  });
+})();

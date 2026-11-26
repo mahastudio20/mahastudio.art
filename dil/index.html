@@ -1,4 +1,7 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><script async src="https://www.googletagmanager.com/gtag/js?id=G-V42WNZNF37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-V42WNZNF37");</script><style>html{scroll-padding-top:84px}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><script async src="https://www.googletagmanager.com/gtag/js?id=G-V42WNZNF37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-V42WNZNF37");</script><style>html{scroll-padding-top:84px}body{margin:0}img{max-width:100%}[hidden]{display:none!important}.co-tot[hidden]+.co-next{display:none}
+.co-q-b{display:flex;gap:8px}.co-q-b a{border:1.5px solid var(--line);border-radius:99px;padding:8px 12px;font-weight:600;font-size:13px;text-decoration:none;color:var(--crust)}
+.end a.lnk,.place a.lnk{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+</style>
 <title>Кондитерская Dil</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Dil — кондитерская в Душанбе: французская выпечка с таджикскими вкусами, торты на заказ, кофе.">
@@ -172,6 +175,127 @@ footer .logo{font-size:34px}
 @media (prefers-reduced-motion:reduce){.band .track,.batch .dot{animation:none}.btn{transition:none}}
 .mbar{display:none}
 @media (max-width:760px){.mbar{display:flex;justify-content:center;position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;box-shadow:0 14px 34px -10px rgba(0,0,0,.55);transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}.mbar.on{transform:none}}
+
+/* ===== demo cart & checkout ===== */
+button{font:inherit;color:inherit}
+.hcart{cursor:pointer;gap:8px}
+.hc-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--anor-ink);color:var(--anor);font-size:12px}
+.mbar{cursor:pointer;border:0}
+.menu{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}.menu .dish:last-child{grid-column:auto}.menu .dish:last-child img{aspect-ratio:4/5}}
+@media (max-width:560px){.menu{grid-template-columns:minmax(0,1fr)}}
+.batch-go{margin-left:6px;border:1.5px solid #E2C48F;background:transparent;color:#E2C48F;border-radius:99px;padding:9px 14px;font:700 13px/1 var(--f-body);cursor:pointer;white-space:nowrap}
+.batch{flex-wrap:wrap}
+.chatfab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:58;display:flex;align-items:center;gap:8px;background:var(--flour);color:var(--crust);border:1px solid var(--line);border-radius:99px;padding:8px 8px 8px 16px;box-shadow:0 14px 34px -12px rgba(0,0,0,.35);font:600 14px/1 var(--f-body)}
+.chatfab a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--anor);color:var(--anor-ink);text-decoration:none}
+.chatfab a svg{width:20px;height:20px;fill:currentColor}
+@media (max-width:760px){.chatfab{bottom:calc(84px + env(safe-area-inset-bottom,0px));right:16px;padding:6px 6px 6px 12px;font-size:13px}.chatfab a{width:38px;height:38px}}
+.ci-img{grid-area:img;width:56px;height:56px;border-radius:10px;object-fit:cover;background:#e4d9c6;display:grid;place-items:center;font-size:24px}
+.co .co-items li{grid-template-columns:56px minmax(0,1fr) auto;grid-template-areas:"img t x" "img q s"}
+.chat-note{margin:0;font-size:12px;color:var(--bark);width:100%}
+@media (max-width:760px){.mbar{width:calc(100% - 32px);max-width:calc(100vw - 32px);white-space:normal;text-align:center;line-height:1.25}}
+@media (max-width:560px){.list li{flex-wrap:wrap;row-gap:6px}.list li .add.mini{margin-left:auto}}
+.add{margin-top:16px}
+.add .btn.sm{margin-top:0;cursor:pointer;border:0}
+.add.mini{margin:0 0 0 12px;flex:none}
+.add-mini{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--anor);background:transparent;color:var(--anor);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.stp{display:inline-flex;align-items:center;gap:2px;border:1.5px solid var(--anor);border-radius:99px;padding:2px}
+.stp button{width:34px;height:34px;border-radius:50%;border:0;background:transparent;color:var(--anor);font-size:20px;line-height:1;cursor:pointer}
+.stp b{min-width:22px;text-align:center;font-variant-numeric:tabular-nums}
+.list li{align-items:center}
+/* cake configurator */
+.cakecfg .cg-l{margin:4px 0 -4px;font:700 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--bark)}
+.cakecfg .chips span i{font-style:normal;font-weight:500;opacity:.7;font-size:12px;margin-left:4px}
+.cg-sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:4px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.cg-sum b[data-cake-price]{font-size:18px}
+.cg-hint{margin:0;font-size:13px;color:var(--bark)}
+/* contacts */
+.demo-tag{display:inline-block;font:700 10px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;border:1px dashed currentColor;border-radius:99px;padding:4px 8px;vertical-align:2px;opacity:.75}
+.qlinks button,.lnk{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:inherit;font-weight:600}
+.demo-note{margin:22px 0 0;font-size:13px;color:rgba(241,237,227,.7)}
+/* dialog */
+.co{padding:0;border:0;margin:0 0 0 auto;width:min(480px,100%);max-width:100%;height:100dvh;max-height:100dvh;background:var(--dough);color:var(--crust)}
+.co::backdrop{background:rgba(22,20,16,.55);backdrop-filter:blur(3px)}
+.co[open]{display:flex;animation:coin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes coin{from{transform:translateX(30px);opacity:0}}
+body.co-lock{overflow:hidden}
+.co-box{display:flex;flex-direction:column;width:100%;height:100%}
+.co-head{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:8px;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 10px;border-bottom:1px solid var(--line)}
+.co-head h2{font-size:22px;text-align:center}
+.co-ic{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:transparent;font-size:20px;cursor:pointer}
+.co-ic[hidden]{display:block!important;visibility:hidden}
+.co-prog{display:flex;gap:6px;list-style:none;margin:0;padding:10px 16px;font:600 11px/1 var(--f-body);letter-spacing:.06em;color:var(--bark)}
+.co-prog li{flex:1;padding-top:8px;border-top:3px solid var(--line);text-align:center}
+.co-prog li.past{border-color:rgba(61,71,51,.45)}
+.co-prog li.on{border-color:var(--anor);color:var(--anor)}
+.co-body{flex:1;overflow:auto;padding:8px 16px 20px;overscroll-behavior:contain}
+.co-step{display:grid;gap:14px;padding:0}
+.co-sub{margin:0;color:var(--bark);font-size:14px}
+.co-empty p{margin:0}
+.co-step>[hidden]{display:none!important}
+.co-items{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.co-items li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"t t x" "q s s";gap:10px 12px;align-items:center;background:var(--flour);border-radius:14px;padding:12px 12px 12px 14px}
+.ci-t{grid-area:t;display:grid;gap:2px}.ci-t span{font-size:13px;color:var(--bark)}
+.co-items .stp{grid-area:q;justify-self:start}
+.ci-s{grid-area:s;justify-self:end;font-variant-numeric:tabular-nums}
+.ci-x{grid-area:x;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:18px}
+.co-tot{display:flex;justify-content:space-between;padding:4px 2px;font-weight:600}
+.co-scen{margin-top:6px;padding-top:14px;border-top:1px dashed var(--line);display:grid;gap:8px}
+.co-scen-b{display:flex;flex-wrap:wrap;gap:8px}
+.co-scen-b button,.co-chips button,.co-seg span{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;font-weight:600;font-size:14px;cursor:pointer;min-height:42px}
+.co-scen-b button{border-color:var(--anor);color:var(--anor)}
+.co-f{border:0;margin:0;padding:0;display:grid;gap:10px}
+.co-f legend{padding:0;margin-bottom:10px;font:700 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--bark)}
+.co-seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.co-seg label{position:relative}
+.co-seg input{position:absolute;opacity:0;pointer-events:none}
+.co-seg span{display:block;text-align:center;border-radius:14px}
+.co-seg input:checked+span{background:var(--anor);border-color:var(--anor);color:var(--anor-ink)}
+.co-seg input:focus-visible+span{outline:2px solid var(--anor);outline-offset:2px}
+.co-pickup{background:var(--flour);border-radius:14px;padding:12px 14px;font-size:14px}
+.co-pickup p{margin:0}
+.co-chips{display:flex;flex-wrap:wrap;gap:8px}
+.co-chips button[aria-pressed="true"]{background:var(--anor);border-color:var(--anor);color:var(--anor-ink)}
+.co-chips button:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+[data-dates] button{display:grid;gap:2px;border-radius:14px;padding:8px 12px;min-width:76px}
+[data-dates] button span{font-weight:500;font-size:12px}
+.co-in{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--bark)}
+.co-in i{font-style:normal;font-weight:500;opacity:.75}
+.co-in small{font-weight:500;font-size:12px}
+.co-in input,.co-in textarea{font:500 16px var(--f-body);padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--crust);min-width:0;resize:vertical}
+.co-lbl{margin:0;font-size:13px;font-weight:600;color:var(--bark)}
+.co-hint{margin:0;font-size:13px;color:var(--bark)}
+[data-custom-note],[data-rv-custom]{background:#f3ead3;border-radius:12px;padding:10px 12px;color:var(--crust)}
+.co-err{margin:0;color:#9b2a2a;font-weight:600}
+.co-rv{background:var(--flour);border-radius:14px;padding:12px 14px}
+.co-rv-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.co-rv-h button{background:none;border:0;color:var(--anor);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
+.co-rv-items{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px}
+.co-rv-items li{display:flex;justify-content:space-between;gap:10px}
+.co-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0;font-size:14px}
+.co-dl dt{color:var(--bark)}.co-dl dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.co-rv-sum{display:grid;gap:6px}
+.co-rv-sum div{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.co-rv-sum i{font-style:normal;color:var(--bark);font-size:12px}
+.co-grand{padding-top:8px;border-top:1px solid var(--line);font-size:16px!important;font-weight:700}
+.co-pay{background:var(--flour);border-radius:14px;padding:18px;text-align:center}
+.co-pay p{margin:0 0 8px}.co-paysum{font:400 34px/1.1 var(--f-display)!important;color:var(--anor)}
+.co-done{display:grid;gap:12px;text-align:left}
+.co-ok{width:56px;height:56px;border-radius:50%;background:var(--anor);color:var(--anor-ink);display:grid;place-items:center;font-size:28px;margin:6px 0 0}
+.co-done h3{font-size:30px;color:var(--anor)}
+.co-done-lead{margin:0;font-size:18px;font-weight:600}
+.co-done .co-dl{background:var(--flour);border-radius:14px;padding:12px 14px}
+.co-demo{margin:4px 0 0;padding:10px 12px;border:1.5px dashed var(--anor);border-radius:12px;font-weight:700;color:var(--anor);text-align:center}
+.co-q{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;font-size:14px}
+.co-q span{display:flex;gap:8px}
+.co-q button{border:1.5px solid var(--line);background:transparent;border-radius:99px;padding:8px 12px;font-weight:600;font-size:13px;cursor:pointer}
+.co-foot{display:flex;align-items:center;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--dough)}
+.co-foot-sum{display:grid;gap:2px;font-size:12px;color:var(--bark)}
+.co-foot-sum b{font:700 18px/1 var(--f-body);color:var(--crust);white-space:nowrap}
+.co-main{flex:1;justify-content:center;border:0;cursor:pointer;padding:16px 18px;text-align:center;line-height:1.2}
+.co-main:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:2147483647;max-width:460px;margin:0 auto;background:var(--crust);color:var(--anor-ink);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 14px 34px -10px rgba(0,0,0,.5)}
+@media (max-width:560px){.co{width:100%}.co[open]{animation:none}}
 </style>
 
 <div class="concept"><div class="wrap"><a href="/sites/" style="color:inherit;text-decoration:none">Концепт сайта от MAHA Studio →</a></div></div>
@@ -179,7 +303,7 @@ footer .logo{font-size:34px}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Dil, в начало">Dil<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></a>
     <nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#cakes">Торты</a><a href="#place">Кофейня</a></nav>
-    <a class="btn fill" href="#cakes">Заказать</a>
+    <button type="button" class="btn fill hcart" data-open-cart>Корзина <span class="hc-n" data-cart-count hidden>0</span></button>
   </div>
 </header>
 
@@ -191,7 +315,7 @@ footer .logo{font-size:34px}
       <h1>Французская выпечка <em>с таджикским сердцем</em></h1>
       <p class="lead">Круассаны на сливочном масле, тарты и торты с фисташкой, инжиром, гранатом и горным мёдом. Печём каждое утро.</p>
       <div class="ctas"><a class="btn fill" href="#cakes">Заказать торт</a><a class="btn ghost" href="#menu">Смотреть меню</a></div>
-      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 21:00</span></div></div>
+      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 21:00</span></div><button type="button" class="batch-go" data-order-time>Заказать к времени</button></div>
     </div>
   </section>
 
@@ -201,20 +325,20 @@ footer .logo{font-size:34px}
     <div class="wrap">
       <div class="head">
         <div><p class="eyebrow">Меню</p><h2 id="menuT">Что сегодня на витрине</h2></div>
-        <p>Всё испекли сегодня утром. Цены в сомони.</p>
+        <p>Всё испекли сегодня утром. Цены в сомони. Добавьте в корзину и заберите с собой или закажите доставку.</p>
       </div>
       <div class="menu">
-        <article class="dish"><img src="img/croissant.jpg" alt="Круассан с фисташковым кремом" loading="lazy"><div class="row"><h3>Фисташковый круассан</h3><span class="price">24 смн</span></div><p>Ламинированное тесто, 27 слоёв, крем из иранской фисташки.</p><a class="btn fill sm" href="#cakes">Заказать</a></article>
-        <article class="dish"><img src="img/figtart.jpg" alt="Тарт со свежим инжиром" loading="lazy"><div class="row"><h3>Тарт с инжиром</h3><span class="price">32 смн</span></div><p>Миндальный крем, свежий инжир, горный мёд и фисташка.</p><a class="btn fill sm" href="#cakes">Заказать</a></article>
-        <article class="dish"><img src="img/medovik.jpg" alt="Кусок медовика с грецким орехом" loading="lazy"><div class="row"><h3>Медовик с орехом</h3><span class="price">28 смн</span></div><p>Восемь коржей на горном мёде, сметанный крем, грецкий орех.</p><a class="btn fill sm" href="#cakes">Заказать</a></article>
+        <article class="dish"><img src="img/croissant_plain.jpg" alt="Круассаны на сливочном масле" decoding="async"><div class="row"><h3>Круассан</h3><span class="price">14 смн</span></div><p>На сливочном масле 82%. Приготовим к нужному времени, заберите горячим.</p><div class="add" data-id="cro"></div></article>
+        <article class="dish"><img src="img/croissant.jpg" alt="Круассан с фисташковым кремом" decoding="async"><div class="row"><h3>Фисташковый круассан</h3><span class="price">24 смн</span></div><p>Ламинированное тесто, 27 слоёв, крем из иранской фисташки.</p><div class="add" data-id="pist"></div></article>
+        <article class="dish"><img src="img/figtart.jpg" alt="Тарт со свежим инжиром" decoding="async"><div class="row"><h3>Тарт с инжиром</h3><span class="price">32 смн</span></div><p>Миндальный крем, свежий инжир, горный мёд и фисташка.</p><div class="add" data-id="fig"></div></article>
+        <article class="dish"><img src="img/medovik.jpg" alt="Кусок медовика с грецким орехом" decoding="async"><div class="row"><h3>Медовик с орехом</h3><span class="price">28 смн</span></div><p>Восемь коржей на горном мёде, сметанный крем, грецкий орех.</p><div class="add" data-id="med"></div></article>
       </div>
       <div class="breads">
         <div><h3>К утреннему кофе</h3><p class="note">Каждое утро в 6:00 ставим тесто, в 8:00 открываем двери.</p></div>
         <ul class="list">
-          <li><b>Круассан</b><i>на сливочном масле 82%</i><span class="fill"></span><span class="price">14 смн</span></li>
-          <li><b>Пан-о-шоколя</b><i>бельгийский шоколад</i><span class="fill"></span><span class="price">18 смн</span></li>
-          <li><b>Булочка с кардамоном</b><i>и урюком</i><span class="fill"></span><span class="price">16 смн</span></li>
-          <li><b>Капучино</b><i>на коровьем или овсяном</i><span class="fill"></span><span class="price">22 смн</span></li>
+          <li><b>Пан-о-шоколя</b><i>бельгийский шоколад</i><span class="fill"></span><span class="price">18 смн</span><span class="add mini" data-id="pan"></span></li>
+          <li><b>Булочка с кардамоном</b><i>и урюком</i><span class="fill"></span><span class="price">16 смн</span><span class="add mini" data-id="bun"></span></li>
+          <li><b>Капучино</b><i>на коровьем или овсяном</i><span class="fill"></span><span class="price">22 смн</span><span class="add mini" data-id="cap"></span></li>
         </ul>
       </div>
     </div>
@@ -222,7 +346,7 @@ footer .logo{font-size:34px}
 
   <section class="cakes" id="cakes" aria-labelledby="cakeT">
     <div class="wrap">
-      <img src="img/cake.jpg" alt="Торт «Анор» с гранатом и сусальным золотом" loading="lazy">
+      <img src="img/cake.jpg" alt="Торт «Анор» с гранатом и сусальным золотом" decoding="async">
       <div>
         <p class="eyebrow">Торты на заказ</p>
         <h2 id="cakeT">Торт к вашему празднику за 48 часов</h2>
@@ -231,20 +355,15 @@ footer .logo{font-size:34px}
           <li><div><b>Согласуем дизайн</b>Пришлём эскиз в WhatsApp в течение часа.</div></li>
           <li><div><b>Заберите или привезём</b>Доставка по Душанбе в холодильной машине.</div></li>
         </ol>
-        <form id="order" novalidate>
-          <p class="demo">Демонстрационная форма</p>
-          <div class="chips" role="group" aria-label="Повод">
-            <label><input type="radio" name="occasion" id="oc1" value="Свадьба" checked><span>Свадьба</span></label>
-            <label><input type="radio" name="occasion" id="oc2" value="Юбилей"><span>Юбилей</span></label>
-            <label><input type="radio" name="occasion" id="oc3" value="День рождения"><span>День рождения</span></label>
-            <label><input type="radio" name="occasion" id="oc4" value="Без повода"><span>Без повода</span></label>
-          </div>
-          <div class="fields">
-            <label for="phone">Телефон<input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+992"></label>
-            <label for="date">Дата праздника<input id="date" type="date"></label>
-          </div>
-          <button class="btn fill" type="submit">Заказать торт</button>
-          <p class="ok" role="status">Это демонстрационная форма. На настоящем сайте заказ сразу придёт кондитеру.</p>
+        <form id="order" class="cakecfg" novalidate>
+          <p class="demo">Демо-заказ</p>
+          <p class="cg-l">Размер</p>
+          <div class="chips" role="radiogroup" aria-label="Размер торта" data-cake="size"></div>
+          <p class="cg-l">Начинка</p>
+          <div class="chips" role="radiogroup" aria-label="Начинка" data-cake="fill"></div>
+          <p class="cg-sum"><span>Торт <b data-cake-name></b></span><b data-cake-price></b></p>
+          <button class="btn fill" type="submit">Добавить торт в корзину</button>
+          <p class="cg-hint">Надпись, цвет и пожелания по составу укажете при оформлении.</p>
         </form>
       </div>
     </div>
@@ -253,11 +372,13 @@ footer .logo{font-size:34px}
   <section class="place" id="place" aria-labelledby="placeT">
     <div class="wrap">
       <figure>
-        <img src="img/interior.jpg" alt="Интерьер кондитерской: травертиновая стойка, витрина с круассанами и тартами, полки с пирожными" loading="lazy">
+        <img src="img/interior.jpg" alt="Интерьер кондитерской: травертиновая стойка, витрина с круассанами и тартами, полки с пирожными" decoding="async">
         <figcaption>
           <h2 id="placeT">Кофейня при кондитерской</h2>
           <div><h4>Адрес</h4><p>Душанбе, проспект Рудаки<br>напротив парка</p></div>
           <div class="hours"><h4>Часы</h4><p>Ежедневно 7:00–22:00<br>Доставка 8:00–21:00</p></div>
+          <div><h4>Телефон</h4><p>+992 00 000-00-00 <span class="demo-tag">демо</span></p></div>
+          <div><h4>Есть вопрос по заказу?</h4><p class="qlinks"><a class="lnk" data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener">WhatsApp</a> · <a class="lnk" data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener">Telegram</a></p></div>
         </figcaption>
       </figure>
     </div>
@@ -272,13 +393,99 @@ footer .logo{font-size:34px}
     <div class="cols">
       <div><h4>Адрес</h4><p>Душанбе, проспект Рудаки<br>напротив парка</p></div>
       <div><h4>Часы</h4><p>Ежедневно 7:00–22:00<br>Доставка 8:00–21:00</p></div>
-      <div><h4>Разделы</h4><p><a href="#menu">Меню</a> · <a href="#cakes">Торты</a> · <a href="#place">Кофейня</a></p></div>
+      <div><h4>Телефон</h4><p>+992 00 000-00-00 <span class="demo-tag">демо</span><br><a class="lnk" data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener">WhatsApp</a> · <a class="lnk" data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener">Telegram</a></p></div>
     </div>
+    <p class="demo-note">Dil — сайт-концепт. Телефон демонстрационный, а кнопки WhatsApp и Telegram в демо открывают чат с MAHA Studio — так же они будут вести в чат кондитерской на настоящем сайте.</p>
   </div>
   <div class="giant" aria-hidden="true"><div class="wrap">Dil<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div></div>
   <div class="legal"><div class="wrap"><span>© Кондитерская Dil · Душанбе</span><a href="/sites/">Концепт сайта от MAHA Studio →</a></div></div>
 </footer>
-<a class="btn fill mbar" href="#cakes">Заказать торт</a>
+<button type="button" class="btn fill mbar" data-open-cart><span data-mbar-label>Корзина пуста · заказать</span></button>
+
+<div class="chatfab" role="group" aria-label="Есть вопрос по заказу?"><span>Есть вопрос?</span><a data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a><a data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.5 1.9 12c-1-.3-1-1 .2-1.5L20.6 3.4c.9-.3 1.6.2 1.3 1.2z"/></svg></a></div>
+<dialog class="co" id="checkout" aria-labelledby="coTitle">
+  <div class="co-box">
+    <div class="co-head">
+      <button type="button" class="co-ic" data-co-back aria-label="Назад" hidden>←</button>
+      <h2 id="coTitle">Корзина</h2>
+      <button type="button" class="co-ic" data-co-close aria-label="Закрыть">×</button>
+    </div>
+    <ol class="co-prog" aria-label="Шаги оформления"><li>Корзина</li><li>Получение</li><li>Проверка</li><li>Готово</li></ol>
+    <div class="co-body">
+
+      <!-- 1. cart -->
+      <section class="co-step" data-s="cart">
+        <div class="co-empty" data-empty>
+          <p>Корзина пока пуста.</p>
+          <p class="co-sub">Добавьте выпечку из меню или попробуйте готовый демо-сценарий:</p>
+        </div>
+        <ul class="co-items" data-items></ul>
+        <div class="co-tot" data-subtotal-row hidden><span>Итого за товары</span><b data-subtotal></b></div><p class="co-hint co-next">Дальше выберете самовывоз или доставку, дату и ко скольки приготовить.</p>
+        <div class="co-scen"><p class="co-sub">Демо-сценарии</p><div class="co-scen-b"><button type="button" data-scen="pickup">4 круассана к 11:00</button><button type="button" data-scen="delivery">Доставка</button><button type="button" data-scen="cake">Торт с пожеланиями</button></div></div>
+      </section>
+
+      <!-- 2. receive -->
+      <section class="co-step" data-s="recv" hidden>
+        <fieldset class="co-f"><legend>Как получить</legend>
+          <div class="co-seg" role="radiogroup"><label><input type="radio" name="how" value="pickup" checked><span>Самовывоз</span></label><label><input type="radio" name="how" value="delivery"><span>Доставка</span></label></div>
+        </fieldset>
+        <div class="co-pickup" data-only="pickup"><p><b>Кондитерская Dil</b><br>Душанбе, проспект Рудаки, напротив парка<br>Ежедневно 7:00–22:00</p></div>
+        <fieldset class="co-f"><legend>Дата</legend><div class="co-chips" data-dates></div><p class="co-hint" data-cake-note hidden>Торты готовим за 48 часов, поэтому ближайшие даты для торта недоступны.</p></fieldset>
+        <fieldset class="co-f"><legend data-time-legend>Время</legend><div class="co-chips" data-times></div></fieldset>
+        <fieldset class="co-f"><legend>Контакты для заказа</legend>
+          <label class="co-in">Имя для заказа<input name="name" autocomplete="off"></label>
+          <label class="co-in">Телефон для связи<input name="phone" type="tel" inputmode="tel" autocomplete="off"></label>
+          <p class="co-hint">Данные тестовые, их можно оставить как есть.</p>
+        </fieldset>
+        <fieldset class="co-f" data-only="delivery" hidden><legend>Адрес доставки</legend>
+          <label class="co-in">Адрес<input name="addr" autocomplete="off"></label>
+          <label class="co-in">Комментарий для курьера <i>необязательно</i><input name="note" autocomplete="off" placeholder="Подъезд, этаж, домофон"></label>
+          <p class="co-hint">Доставку организует кондитерская. Тестовая стоимость доставки — <b data-fee></b>.</p>
+        </fieldset>
+        <fieldset class="co-f co-cake" data-cake-block hidden><legend>Торт</legend>
+          <p class="co-lbl">Размер</p><div class="co-chips" data-cake-size></div>
+          <p class="co-lbl">Начинка</p><div class="co-chips" data-cake-fill></div>
+          <label class="co-in">Пожелания к торту <i>необязательно</i><textarea name="wish" rows="2"></textarea><small>Например, надпись, цвет или оформление</small></label>
+          <label class="co-in">Аллергия или ограничения по составу <i>необязательно</i><textarea name="allergy" rows="2"></textarea></label>
+          <p class="co-hint" data-custom-note hidden>Вы указали индивидуальные пожелания. Кондитерская уточнит состав, возможность приготовления и стоимость до оплаты.</p>
+        </fieldset>
+        <p class="co-err" data-err hidden></p>
+      </section>
+
+      <!-- 3. review -->
+      <section class="co-step" data-s="review" hidden>
+        <div class="co-rv"><div class="co-rv-h"><b>Товары</b><button type="button" data-goto="cart">Изменить</button></div><ul class="co-rv-items" data-rv-items></ul></div>
+        <div class="co-rv"><div class="co-rv-h"><b>Получение</b><button type="button" data-goto="recv">Изменить</button></div><dl class="co-dl" data-rv-info></dl></div>
+        <div class="co-rv co-rv-sum" data-rv-sum></div>
+        <p class="co-hint" data-rv-custom hidden>Перед оплатой кондитерская уточнит состав, возможность приготовления и стоимость торта.</p>
+      </section>
+
+      <!-- 4. pay (demo) -->
+      <section class="co-step" data-s="pay" hidden>
+        <div class="co-pay"><p class="co-sub">Демо-оплата</p><p class="co-paysum" data-pay-sum></p><p>Это демонстрация: данные карты не запрашиваются и деньги не списываются.</p></div>
+      </section>
+
+      <!-- 5. done -->
+      <section class="co-step" data-s="done" hidden>
+        <div class="co-done">
+          <p class="co-ok" aria-hidden="true">✓</p>
+          <h3 data-done-title>Демо-заказ №104</h3>
+          <p class="co-done-lead" data-done-lead></p>
+          <dl class="co-dl" data-done-info></dl>
+          <p class="co-hint" data-done-hint></p>
+          <p class="co-demo">Демо: деньги не списаны, заказ не отправлен</p>
+        </div>
+      </section>
+
+      <div class="co-q"><b>Есть вопрос по заказу?</b><span class="co-q-b"><a class="lnk" data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener">WhatsApp</a><a class="lnk" data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener">Telegram</a></span><p class="chat-note">Откроется чат с готовым сообщением о вашем заказе. В демо сообщение придёт в MAHA Studio.</p></div>
+    </div>
+    <div class="co-foot">
+      <div class="co-foot-sum"><span data-foot-label>Итого</span><b data-foot-total>0 смн</b></div>
+      <button type="button" class="btn fill co-main" data-co-main>Оформить</button>
+    </div>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite" hidden></div>
 
 <script>
 (function(){
@@ -292,16 +499,12 @@ footer .logo{font-size:34px}
     else el.textContent='Свежие круассаны — в '+next+':00';
   }
   upd(); setInterval(upd,60000);
-  var bar=document.querySelector('.mbar'), vis={};
-  if(bar && 'IntersectionObserver' in window){ var io=new IntersectionObserver(function(es){ es.forEach(function(e){ vis[e.target.id||'hero']=e.isIntersecting; }); bar.classList.toggle('on', !vis.hero && !vis.order); }); io.observe(document.querySelector('.hero')); io.observe(document.getElementById('order')); }
-  var f=document.getElementById('order'), ph=document.getElementById('phone');
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    if(ph.value.replace(/\D/g,'').length<7){ ph.focus(); ph.setAttribute('aria-invalid','true'); return; }
-    ph.removeAttribute('aria-invalid'); f.classList.add('sent');
-  });
+  var bar=document.querySelector('.mbar'), heroVis=true;
+  window.__dilBar=function(){ if(bar) bar.classList.toggle('on', !heroVis || (window.__dilCount||0)>0); };
+  if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
+<script src="checkout.js?v=3"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){

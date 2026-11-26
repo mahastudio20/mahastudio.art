@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="/css/maha.css?v=20261127">
+<link rel="stylesheet" href="/css/maha.css?v=20261127f">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V42WNZNF37"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-V42WNZNF37");</script>
 </head>
 <body>
@@ -40,7 +40,7 @@
   <a href="/about/">Обо мне</a>
   <div class="mm-foot">
     <div class="mm-row"><span class="langs" role="group" aria-label="Язык"><button type="button" data-l="ru" class="on">RU</button><button type="button" data-l="tj">TJ</button><button type="button" data-l="en">EN</button></span><span><a class="ico" href="https://wa.me/992200119044?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9C%D0%B0%D1%85%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a> <a class="ico" href="https://t.me/Mahchik81" target="_blank" rel="noopener" aria-label="Telegram"><svg><use href="#i-tg"/></svg></a> <a class="ico" href="https://www.instagram.com/mahchik.ai/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a></span></div>
-    <a class="btn cream" href="#call">Оставить заявку</a>
+    <a class="btn cream" href="#call">Обсудить проект</a>
   </div>
 </div>
 <main id="top">
@@ -64,7 +64,7 @@
           <p class="label camel">Сайт-концепт</p>
           <h3>Dil — сайт-концепт для кондитерской</h3>
           <p>Сайт с видео на первом экране, меню и формой заказа торта. Для проекта я разработала дизайн, написала тексты и создала фото и видео.</p>
-          <a class="btn line" href="/dil/" target="_blank" rel="noopener">Посмотреть демо</a>
+          <div class="ex-btns"><button type="button" class="btn cream" data-dil-demo aria-haspopup="dialog">Попробовать заказ</button><a class="btn line" href="/dil/" target="_blank" rel="noopener">Открыть сайт Dil</a></div>
         </article>
         <article>
           <a class="ex-vis dil" href="/" aria-label="Открыть главную MAHA Studio"><span class="dv-browser desk"><span class="browser"><i></i><i></i><i></i></span><img src="/img/w/this_site.jpg" alt="Главная страница MAHA Studio" loading="lazy"></span><span class="ex-phone phone-ui"><img src="/img/w/maha_phone.jpg" alt="Кейс «Бихӯр, ҷомаам» на телефоне" loading="lazy"></span></a>
@@ -151,6 +151,48 @@
     </div>
   </section>
 
+  <dialog class="dd" id="dilDemo" aria-labelledby="ddTitle">
+    <div class="dd-phone">
+      <div class="dd-top">
+        <span class="dd-logo">Dil<i>♥</i></span>
+        <ol class="dd-steps" aria-label="Шаги"><li class="on">1</li><li>2</li><li>3</li></ol>
+        <button type="button" class="dd-x" data-dd-close aria-label="Закрыть">×</button>
+      </div>
+
+      <section class="dd-step" data-step="1">
+        <p class="dd-kicker">Меню</p>
+        <h3 id="ddTitle">Что сегодня на витрине</h3>
+        <ul class="dd-menu">
+          <li><img src="/dil/img/croissant.jpg" alt="" loading="lazy"><span><b>Фисташковый круассан</b><i>24 смн</i></span></li>
+          <li><img src="/dil/img/figtart.jpg" alt="" loading="lazy"><span><b>Тарт с инжиром</b><i>32 смн</i></span></li>
+          <li><img src="/dil/img/medovik.jpg" alt="" loading="lazy"><span><b>Медовик с орехом</b><i>28 смн</i></span></li>
+        </ul>
+        <button type="button" class="dd-cake" data-dd-go="2"><img src="/dil/img/cake.jpg" alt="" loading="lazy"><span><b>Торты на заказ</b><i>Выбрать торт →</i></span></button>
+      </section>
+
+      <section class="dd-step" data-step="2" hidden>
+        <p class="dd-kicker">Торт на заказ</p>
+        <h3>Выберите торт</h3>
+        <div class="dd-group" data-k="taste"><p class="dd-lbl">Вкус</p><div class="dd-chips"><button type="button">Фисташка</button><button type="button">Инжир</button><button type="button" aria-pressed="true">Гранат</button><button type="button">Горный мёд</button></div></div>
+        <div class="dd-group" data-k="occasion"><p class="dd-lbl">Повод</p><div class="dd-chips"><button type="button">Свадьба</button><button type="button">Юбилей</button><button type="button" aria-pressed="true">День рождения</button><button type="button">Без повода</button></div></div>
+        <div class="dd-group" data-k="weight"><p class="dd-lbl">Вес</p><div class="dd-chips"><button type="button">1 кг</button><button type="button" aria-pressed="true">2 кг</button><button type="button">3 кг</button></div></div>
+        <div class="dd-group" data-k="when"><p class="dd-lbl">Когда</p><div class="dd-chips"><button type="button">Через 2 дня</button><button type="button" aria-pressed="true">В выходные</button><button type="button">Через неделю</button></div></div>
+        <div class="dd-nav"><button type="button" class="dd-back" data-dd-go="1">← Меню</button><button type="button" class="dd-next" data-dd-go="3">Посмотреть сообщение</button></div>
+      </section>
+
+      <section class="dd-step" data-step="3" hidden>
+        <p class="dd-kicker">Предпросмотр сообщения</p>
+        <h3>Так заказ увидит кондитер</h3>
+        <div class="dd-chat">
+          <p class="dd-bubble"><span>Здравствуйте! Хочу заказать торт.</span><br><span>Вкус:</span> <b data-v="taste"></b><br><span>Повод:</span> <b data-v="occasion"></b><br><span>Вес:</span> <b data-v="weight"></b><br><span>Когда:</span> <b data-v="when"></b></p>
+        </div>
+        <p class="dd-note">Демонстрация. Заказ не отправляется.</p>
+        <div class="dd-nav"><button type="button" class="dd-back" data-dd-go="2">← Изменить</button><button type="button" class="dd-next" data-dd-go="1">Начать сначала</button></div>
+        <a class="dd-full" href="/dil/" target="_blank" rel="noopener">Открыть полный сайт Dil →</a>
+      </section>
+    </div>
+  </dialog>
+
   <!-- CONTACT -->
   <section id="contact" class="contact">
     <img src="/img/w/sherozi_20.jpg" alt="">
@@ -191,8 +233,8 @@
   <p id="lbCap"></p>
 </dialog>
 
-<script src="/js/maha.js?v=20261127"></script>
-<script src="/js/typo.js?v=20261127"></script>
-<script src="/js/i18n.js?v=20261127"></script>
+<script src="/js/maha.js?v=20261127f"></script>
+<script src="/js/typo.js?v=20261127f"></script>
+<script src="/js/i18n.js?v=20261127f"></script>
 </body>
 </html>
