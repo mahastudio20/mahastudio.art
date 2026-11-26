@@ -4,7 +4,7 @@
 </style>
 <title>Кондитерская Dil</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Dil — кондитерская в Душанбе: французская выпечка с таджикскими вкусами, торты на заказ, кофе.">
+<meta name="description" content="Кондитерская Dil в Душанбе: французская выпечка с таджикскими вкусами, торты на заказ, кофе.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700&family=Great+Vibes&display=swap">
 <style>
@@ -181,8 +181,6 @@ button{font:inherit;color:inherit}
 .hcart{cursor:pointer;gap:8px}
 .hc-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--anor-ink);color:var(--anor);font-size:12px}
 .mbar{cursor:pointer;border:0}
-.menu{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:1100px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}.menu .dish:last-child{grid-column:auto}.menu .dish:last-child img{aspect-ratio:4/5}}
 @media (max-width:560px){.menu{grid-template-columns:minmax(0,1fr)}}
 .batch-go{margin-left:6px;border:1.5px solid #E2C48F;background:transparent;color:#E2C48F;border-radius:99px;padding:9px 14px;font:700 13px/1 var(--f-body);cursor:pointer;white-space:nowrap}
 .batch{flex-wrap:wrap}
@@ -321,8 +319,7 @@ body.co-lock{overflow:hidden}
       <p class="eyebrow">Кондитерская · Душанбе</p>
       <h1>Французская выпечка <em>с таджикским сердцем</em></h1>
       <p class="lead">Круассаны на сливочном масле, тарты и торты с фисташкой, инжиром, гранатом и горным мёдом. Печём каждое утро.</p>
-      <div class="ctas"><a class="btn fill" href="#cakes">Заказать торт</a><a class="btn ghost" href="#menu">Смотреть меню</a></div>
-      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны — в 15:00</b><span>Новый противень каждый час, с 8:00 до 20:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
+      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны в 15:00</b><span>Новый противень каждый час, с 8:00 до 20:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
     </div>
   </section>
 
@@ -335,7 +332,6 @@ body.co-lock{overflow:hidden}
         <p>Всё испекли сегодня утром. Цены в сомони. Добавьте в корзину и заберите с собой или закажите доставку.</p>
       </div>
       <div class="menu">
-        <article class="dish"><img src="img/croissant_plain2.jpg" alt="Круассаны на сливочном масле" decoding="async" style="object-position:50% 88%"><div class="row"><h3>Круассан</h3><span class="price">14 смн</span></div><p>На сливочном масле 82%. Приготовим к нужному времени, заберите горячим.</p><div class="add" data-id="cro"></div></article>
         <article class="dish"><img src="img/croissant.jpg" alt="Круассан с фисташковым кремом" decoding="async"><div class="row"><h3>Фисташковый круассан</h3><span class="price">24 смн</span></div><p>Ламинированное тесто, 27 слоёв, крем из иранской фисташки.</p><div class="add" data-id="pist"></div></article>
         <article class="dish"><img src="img/figtart.jpg" alt="Тарт со свежим инжиром" decoding="async"><div class="row"><h3>Тарт с инжиром</h3><span class="price">32 смн</span></div><p>Миндальный крем, свежий инжир, горный мёд и фисташка.</p><div class="add" data-id="fig"></div></article>
         <article class="dish"><img src="img/medovik.jpg" alt="Кусок медовика с грецким орехом" decoding="async"><div class="row"><h3>Медовик с орехом</h3><span class="price">28 смн</span></div><p>Восемь коржей на горном мёде, сметанный крем, грецкий орех.</p><div class="add" data-id="med"></div></article>
@@ -383,7 +379,7 @@ body.co-lock{overflow:hidden}
         <figcaption>
           <h2 id="placeT">Кофейня при кондитерской</h2>
           <div><h4>Адрес</h4><p>Душанбе, проспект Рудаки<br>напротив парка</p></div>
-          <div class="hours"><h4>Часы</h4><p>Ежедневно 8:00–21:00<br>Доставка 10:00–20:00</p></div>
+          <div class="hours"><h4>Часы</h4><p>Ежедневно 8:00–21:00<br>Доставка 8:00–20:00</p></div>
           <div><h4>Телефон</h4><p>+992 00 000-00-00 <span class="demo-tag">демо</span></p></div>
           <div><h4>Есть вопрос по заказу?</h4><p class="qlinks"><a class="lnk" data-chat="wa" href="https://wa.me/992200119044" target="_blank" rel="noopener">WhatsApp</a> · <a class="lnk" data-chat="tg" href="https://t.me/Mahchik81" target="_blank" rel="noopener">Telegram</a></p></div>
         </figcaption>
@@ -397,7 +393,7 @@ body.co-lock{overflow:hidden}
     <p class="eyebrow">Ждём вас</p>
     <h2>Назовите время, и горячие круассаны будут ждать вас</h2>
     <div class="ctas"><button type="button" class="btn fill" data-order-time>Забрать к нужному времени</button><a class="btn ghost" href="#cakes">Заказать торт</a></div>
-    <p class="demo-note">Dil — сайт-концепт. Телефон демонстрационный, а кнопки WhatsApp и Telegram в демо открывают чат с MAHA Studio — так же они будут вести в чат кондитерской на настоящем сайте.</p>
+    <p class="demo-note">Это сайт-концепт кондитерской Dil. Телефон демонстрационный, а кнопки WhatsApp и Telegram в демо открывают чат с MAHA Studio. На настоящем сайте они будут вести в чат кондитерской.</p>
   </div>
   <div class="giant" aria-hidden="true"><div class="wrap">Dil<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div></div>
   <div class="legal"><div class="wrap"><span>© Кондитерская Dil · Душанбе</span><a href="/sites/">Концепт сайта от MAHA Studio →</a></div></div>
@@ -441,7 +437,7 @@ body.co-lock{overflow:hidden}
         <fieldset class="co-f" data-only="delivery" hidden><legend>Адрес доставки</legend>
           <label class="co-in">Адрес<input name="addr" autocomplete="off"></label>
           <label class="co-in">Комментарий для курьера <i>необязательно</i><input name="note" autocomplete="off" placeholder="Подъезд, этаж, домофон"></label>
-          <p class="co-hint">Доставку организует кондитерская. Тестовая стоимость доставки — <b data-fee></b>.</p>
+          <p class="co-hint">Доставку организует кондитерская. Тестовая стоимость доставки: <b data-fee></b>.</p>
         </fieldset>
         <fieldset class="co-f co-cake" data-cake-block hidden><legend>Торт</legend>
           <p class="co-lbl">Размер</p><div class="co-chips" data-cake-size></div>
@@ -495,9 +491,9 @@ body.co-lock{overflow:hidden}
   function upd(){
     var now=new Date(), h=(now.getUTCHours()+5)%24, m=now.getUTCMinutes();
     var next = m===0 ? h : h+1;
-    if(h<8) el.textContent='Первые круассаны — в 8:00';
-    else if(next>20) el.textContent='Завтра первые круассаны — в 8:00';
-    else el.textContent='Свежие круассаны — в '+next+':00';
+    if(h<8) el.textContent='Первые круассаны к 8:00';
+    else if(next>20) el.textContent='Завтра первые круассаны к 8:00';
+    else el.textContent='Свежие круассаны в '+next+':00';
   }
   upd(); setInterval(upd,60000);
   var bar=document.querySelector('.mbar'), heroVis=true;
@@ -505,7 +501,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=5"></script>
+<script src="checkout.js?v=7"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){

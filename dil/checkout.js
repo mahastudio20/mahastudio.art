@@ -35,7 +35,7 @@
   function dayLong(i){ var d=dayDate(i); var pre=i===0?'сегодня, ':i===1?'завтра, ':''; return pre+d.getDate()+' '+MONTHS[d.getMonth()]; }
   function slots(){
     if(st.how==='pickup'){ var a=[]; for(var h=8;h<=20;h++) a.push({k:h+':00',h:h}); return a; }
-    return [{k:'10:00–12:00',h:10},{k:'12:00–14:00',h:12},{k:'14:00–16:00',h:14},{k:'16:00–18:00',h:16},{k:'18:00–20:00',h:18}];
+    return [{k:'8:00–10:00',h:8},{k:'10:00–12:00',h:10},{k:'12:00–14:00',h:12},{k:'14:00–16:00',h:14},{k:'16:00–18:00',h:16},{k:'18:00–20:00',h:18}];
   }
   function slotOk(s,day){ if(day>0) return true; var n=nowDu(); var lead=st.how==='pickup'?0.5:1.5; return s.h > n.getHours()+n.getMinutes()/60+lead; }
   function minDay(){ return hasCake()?2:0; }
@@ -136,8 +136,8 @@
   function renderDone(kind){
     var lead, hint, rows;
     if(kind==='custom'){
-      lead='Следующий шаг — согласование деталей с кондитерской.';
-      hint='Кондитерская свяжется по телефону, уточнит состав, возможность приготовления и стоимость торта. Оплата — только после согласования.';
+      lead='Дальше кондитерская согласует с вами детали заказа.';
+      hint='Кондитерская свяжется по телефону, уточнит состав, возможность приготовления и стоимость торта. Оплата только после согласования.';
       rows=[['Номер заказа','№'+ORDER_NO],['Торт',lineName(cakeLine())],['Пожелания',st.wish||'—'],['Аллергия, состав',st.allergy||'—'],['Способ',st.how==='pickup'?'Самовывоз':'Доставка'],['Дата',dayLong(st.day)],['Время',st.time]];
     } else if(st.how==='pickup'){
       lead=crossPhrase()||('Заказ будет готов к '+st.time+'.');
@@ -199,7 +199,7 @@
   /* ---------- scenarios ---------- */
   function scen(k){
     st.wish=''; st.allergy=''; st.note='';
-    if(k==='pickup'){ cart=[{id:'cro',qty:4}]; st.how='pickup'; st.day=0; st.time='11:00'; if(!slotOk({h:11},0)) st.day=1; }
+    if(k==='pickup'){ cart=[{id:'pist',qty:4}]; st.how='pickup'; st.day=0; st.time='11:00'; if(!slotOk({h:11},0)) st.day=1; }
     if(k==='delivery'){ cart=[{id:'pist',qty:2},{id:'fig',qty:1},{id:'cap',qty:2}]; st.how='delivery'; st.day=1; st.time='12:00–14:00'; st.note='Домофон 5, третий этаж'; }
     if(k==='cake'){ cart=[{id:'cake',qty:1,cake:{size:'1.5',fill:'Гранат'}}]; st.how='pickup'; st.day=2; st.time='16:00'; st.wish='Надпись «С днём рождения, мама», белый крем и гранат'; st.allergy='Без орехов'; }
     st.name=TEST.name; st.phone=TEST.phone; st.addr=TEST.addr;
@@ -224,8 +224,8 @@
     if((b=t.closest('[data-csize]'))){ cakeLine().cake.size=b.getAttribute('data-csize'); render(); renderBadges(); return; }
     if((b=t.closest('[data-cfill]'))){ cakeLine().cake.fill=b.getAttribute('data-cfill'); render(); return; }
     if((b=t.closest('[data-chat]'))){ b.href=chatLink(b.getAttribute('data-chat')); ev('dil_chat_'+b.getAttribute('data-chat')); return; }
-    if(t.closest('[data-order-delivery]')){ st.how='delivery'; var dh=nowDu().getHours(); st.day=dh>=17?1:0; st.time=''; open(cart.length?'recv':'cart'); if(!cart.length) toast('Добавьте выпечку из меню, а затем выберите время доставки. Доставка по Душанбе с 10:00 до 20:00.'); return; }
-    if(t.closest('[data-order-time]')){ if(!cart.length) cart=[{id:'cro',qty:1}]; st.how='pickup'; var nh=nowDu().getHours()+1; if(nh<8) nh=8; if(nh>20){ st.day=1; nh=8; } else st.day=0; st.time=nh+':00'; sync(); open('recv'); return; }
+    if(t.closest('[data-order-delivery]')){ st.how='delivery'; var dh=nowDu().getHours(); st.day=dh>=17?1:0; st.time=''; open(cart.length?'recv':'cart'); if(!cart.length) toast('Добавьте выпечку из меню, а затем выберите время доставки. Доставка по Душанбе с 8:00 до 20:00.'); return; }
+    if(t.closest('[data-order-time]')){ if(!cart.length) cart=[{id:'pist',qty:1}]; st.how='pickup'; var nh=nowDu().getHours()+1; if(nh<8) nh=8; if(nh>20){ st.day=1; nh=8; } else st.day=0; st.time=nh+':00'; sync(); open('recv'); return; }
   });
   dlg.addEventListener('change',function(e){ if(e.target.name==='how'){ st.how=e.target.value; render(); } });
   dlg.addEventListener('input',function(e){ var n=e.target.name; if(n in st){ st[n]=e.target.value; if(n==='wish'||n==='allergy'){ $('[data-custom-note]').hidden=!isCustom(); } } });
