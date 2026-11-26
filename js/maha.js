@@ -1,4 +1,4 @@
-(function(){
+﻿(function(){
   var nav=document.getElementById('nav');
   function onScroll(){ nav.classList.toggle('solid', window.scrollY>60); }
   window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
@@ -209,4 +209,12 @@
     var g=t.closest('[data-dd-go]'); if(g){ go(+g.getAttribute('data-dd-go')); if(g.getAttribute('data-dd-go')==='3' && window.gtag) gtag('event','dil_demo_preview',{page_path:location.pathname}); return; }
     var chip=t.closest('.dd-chips button'); if(chip){ chip.parentNode.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x===chip?'true':'false'); }); }
   });
+})();
+/* dock v2: show the bottom contact bar only after the first screen (its buttons would duplicate the hero's) */
+(function(){
+  var d=document.querySelector('.dock'); if(!d) return;
+  var h=document.querySelector('.hero .btns, .hero .ctas, .phero .btns') || document.querySelector('.hero, .phero');
+  if(!h){ d.classList.add('on'); return; }
+  function upd(){ d.classList.toggle('on', h.getBoundingClientRect().bottom < 0); }
+  addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
 })();

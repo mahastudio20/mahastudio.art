@@ -1009,3 +1009,12 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 /* crop fixes 27.11: service cards 4:5 so vertical frames are not cut */
 .scards .sc-img{aspect-ratio:4/5}
 .scards .sc-img img,.scards .sc-img video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* dock v2 (27.11): appears after the first screen, aligned to the page gutter, one height, WhatsApp icon in its own green */
+.dock{padding:10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));transform:translateY(110%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.dock.on{transform:none}
+.dock a{min-height:48px;padding-block:0;box-sizing:border-box}
+.dock svg.di{width:17px;height:17px;fill:#25D366}
+.dock a.tg{flex:0 0 48px;height:auto;min-height:48px;align-self:stretch;border-radius:2px;display:grid;place-items:center}
+@media (prefers-reduced-motion:reduce){.dock{transition:none}}
+.sx-media.tall{aspect-ratio:2/3}
