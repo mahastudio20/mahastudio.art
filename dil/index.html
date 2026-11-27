@@ -295,6 +295,7 @@ body.co-lock{overflow:hidden}
 .co-done h3{font-size:30px;color:var(--anor)}
 .co-done-lead{margin:0;font-size:18px;font-weight:600}
 .co-done .co-dl{background:var(--flour);border-radius:14px;padding:12px 14px}
+.co-dl-cap{margin:6px 0 -4px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .co-demo{margin:4px 0 0;padding:10px 12px;border:1.5px dashed var(--anor);border-radius:12px;font-weight:700;color:var(--anor);text-align:center}
 .co-q{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;font-size:14px}
 .co-q span{display:flex;gap:8px}
@@ -362,7 +363,7 @@ body.co-lock{overflow:hidden}
         <ol class="steps">
           <li><div><b>Выберите повод и вкус</b>Свадьба, юбилей, день рождения или просто так.</div></li>
           <li><div><b>Согласуем дизайн</b>Пришлём эскиз в WhatsApp в течение часа.</div></li>
-          <li><div><b>Заберите или привезём</b>Доставка по Душанбе в холодильной машине.</div></li>
+          <li><div><b>Заберите сами или мы привезём</b>Доставка по Душанбе в холодильной машине.</div></li>
         </ol>
         <form id="order" class="cakecfg" novalidate>
           <p class="demo">Демо-заказ</p>
@@ -465,16 +466,17 @@ body.co-lock{overflow:hidden}
 
       <!-- 4. pay (demo) -->
       <section class="co-step" data-s="pay" hidden>
-        <div class="co-pay"><p class="co-sub">Демо-оплата</p><p class="co-paysum" data-pay-sum></p><p>Это демонстрация: данные карты не запрашиваются и деньги не списываются.</p></div>
+        <div class="co-pay"><p class="co-sub">Сумма заказа</p><p class="co-paysum" data-pay-sum></p><p>Данные карты не запрашиваются, деньги не списываются.</p></div>
       </section>
 
       <!-- 5. done -->
       <section class="co-step" data-s="done" hidden>
         <div class="co-done">
           <p class="co-ok" aria-hidden="true">✓</p>
-          <h3 data-done-title>Демо-заказ №104</h3>
-          <p class="co-demo">Демонстрация завершена. Деньги не списаны. Заказ не отправлен.</p>
+          <h3>Демонстрация завершена</h3>
+          <p class="co-demo">Деньги не списаны.<br>Заказ не отправлен.</p>
           <p class="co-done-lead" data-done-lead></p>
+          <p class="co-sub co-dl-cap" data-done-title>Данные демо-заказа №104</p>
           <dl class="co-dl" data-done-info></dl>
           <p class="co-hint" data-done-hint></p>
         </div>
@@ -507,7 +509,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=10"></script>
+<script src="checkout.js?v=13"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){

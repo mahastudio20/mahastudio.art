@@ -136,19 +136,19 @@
   function renderDone(kind){
     var lead, hint, rows;
     if(kind==='custom'){
-      lead='Дальше кондитерская согласует с вами детали заказа.';
-      hint='Кондитерская свяжется по телефону, уточнит состав, возможность приготовления и стоимость торта. Оплата только после согласования.';
-      rows=[['Номер заказа','№'+ORDER_NO],['Торт',lineName(cakeLine())],['Пожелания',st.wish||'—'],['Аллергия, состав',st.allergy||'—'],['Способ',st.how==='pickup'?'Самовывоз':'Доставка'],['Дата',dayLong(st.day)],['Время',st.time]];
+      lead='В рабочем сценарии следующим шагом было бы согласование деталей торта.';
+      hint='Кондитерская позвонила бы вам, уточнила состав, оформление и стоимость. Оплата только после согласования.';
+      rows=[['Торт',lineName(cakeLine())],['Пожелания',st.wish||'—'],['Аллергия, состав',st.allergy||'—'],['Способ',st.how==='pickup'?'Самовывоз':'Доставка'],['Дата',dayLong(st.day)],['Время',st.time]];
     } else if(st.how==='pickup'){
       lead=crossPhrase()||('Заказ будет готов к\u00A0'+st.time+'.');
-      hint='При получении назовите имя или номер заказа.';
-      rows=[['Самовывоз','Кондитерская Dil, проспект Рудаки, напротив парка'],['Дата',dayLong(st.day)],['Время',st.time],['Оплачено (демо)',money(total())]];
+      hint='В рабочем сценарии при получении достаточно назвать имя или номер заказа.';
+      rows=[['Самовывоз','Кондитерская Dil, проспект Рудаки, напротив парка'],['Дата',dayLong(st.day)],['Время',st.time],['Пробная оплата',money(total())]];
     } else {
-      lead='Доставим заказ '+dayLong(st.day)+', '+st.time+'.';
-      hint='Курьер позвонит за 15 минут до приезда.';
-      rows=[['Номер заказа','№'+ORDER_NO],['Адрес',st.addr],['Дата',dayLong(st.day)],['Время',st.time],['Оплачено (демо)',money(total())+' с доставкой']];
+      lead='Доставка '+dayLong(st.day)+', '+st.time+'.';
+      hint='В рабочем сценарии курьер позвонил бы за 15 минут до приезда.';
+      rows=[['Способ','Доставка'],['Адрес',st.addr],['Дата',dayLong(st.day)],['Время',st.time],['Пробная оплата',money(total())+' с доставкой']];
     }
-    $('[data-done-title]').textContent='Демо-заказ №'+ORDER_NO;
+    $('[data-done-title]').textContent='Данные демо-заказа №'+ORDER_NO;
     $('[data-done-lead]').textContent=lead; $('[data-done-hint]').textContent=hint;
     $('[data-done-info]').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('');
   }
@@ -156,8 +156,8 @@
   function go(s){
     step=s;
     $$('.co-step',dlg).forEach(function(el){ el.hidden=el.getAttribute('data-s')!==s; });
-    var titles={cart:'Корзина',recv:'Получение заказа',review:'Проверка заказа',pay:'Оплата',done:'Заказ принят'};
-    $('#coTitle').textContent=(s==='done'&&doneKind==='custom')?'Заказ на согласовании':titles[s];
+    var titles={cart:'Корзина',recv:'Получение заказа',review:'Проверка заказа',pay:'Пробная оплата',done:'Демо-заказ'};
+    $('#coTitle').textContent=titles[s];
     var pi={cart:0,recv:1,review:2,pay:2,done:3}[s]; $$('.co-prog li',dlg).forEach(function(li,i){ li.classList.toggle('on',i===pi); li.classList.toggle('past',i<pi); });
     $('[data-co-back]').hidden=(s==='cart'||s==='done');
     render(); var b=$('.co-body',dlg); if(b) b.scrollTop=0;
@@ -168,9 +168,9 @@
     foot.hidden=false; main.disabled=false; lab.textContent=fee()?'Итого с доставкой':'Итого'; tot.textContent=money(total());
     if(step==='cart'){ main.textContent='Оформить'; main.disabled=!cart.length; lab.textContent='Итого'; tot.textContent=money(subtotal()); }
     if(step==='recv'){ main.textContent='Проверить заказ'; }
-    if(step==='review'){ main.textContent=isCustom()?'Согласовать заказ':'Попробовать оплату'; if(isCustom()) lab.textContent='Предварительно'; }
-    if(step==='pay'){ main.textContent='Оплатить '+money(total())+' (демо)'; $('[data-pay-sum]').textContent=money(total()); }
-    if(step==='done'){ main.textContent='Вернуться на сайт'; lab.textContent=doneKind==='custom'?'Предварительно':'Демо-оплата'; }
+    if(step==='review'){ main.textContent=isCustom()?'Согласовать заказ':'Перейти к пробной оплате'; if(isCustom()) lab.textContent='Предварительно'; }
+    if(step==='pay'){ main.textContent='Пробная оплата · '+money(total()); $('[data-pay-sum]').textContent=money(total()); }
+    if(step==='done'){ main.textContent='Вернуться на сайт'; lab.textContent=doneKind==='custom'?'Предварительно':'Пробная оплата'; }
   }
   function sync(){ renderAdds(); renderBadges(); if(dlg.open) render(); }
   function validate(){
