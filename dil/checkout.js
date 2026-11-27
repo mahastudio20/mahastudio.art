@@ -239,4 +239,7 @@
 
   renderCakeCfg(); sync();
   window.DilDemo={scen:scen, go:go, open:open}; // для предпросмотра
+  /* вход в полный сценарий по ссылке: /dil/#demo-pickup */
+  function fromHash(){ var h=location.hash.replace('#demo-',''); if(h!==location.hash&&/^(pickup|delivery|cake)$/.test(h)) setTimeout(function(){ scen(h); },350); }
+  fromHash(); window.addEventListener('hashchange',fromHash);
 })();

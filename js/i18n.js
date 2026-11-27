@@ -43,7 +43,7 @@ window.MAHA_I18N = {
 "для вашего бренда":["for your brand","барои бренди шумо"],
 "Подарок к 60-летию отца: фильм о его жизни.":["A gift for a father's 60th birthday: a film about his life.","Тӯҳфа ба 60-солагии падар: филм дар бораи ҳаёти ӯ."],
 "Шестиминутный фильм по нескольким семейным фото: сценарий, герои, эпохи с 1970‑х, песня, голос.":["A six-minute film from a few family photos: script, characters, eras since the 1970s, a song, voice.","Филми шашдақиқаӣ аз чанд акси оилавӣ: сенария, қаҳрамонҳо, давраҳо аз солҳои 1970, суруд, овоз."],
-"«Этот ролик — весь зал плакал».":["“The whole hall cried at this film.”","«Тамоми толор гиря кард»."],
+"«Этот ролик… весь зал плакал».":["“The whole hall cried at this film.”","«Тамоми толор гиря кард»."],
 "Хотите такого героя":["Want a character like this","Чунин қаҳрамон"],
 "для своего бренда?":["for your brand?","барои бренди худ мехоҳед?"],
 "Написать в WhatsApp":["Write on WhatsApp","Дар WhatsApp навиштан"],
@@ -252,7 +252,7 @@ window.MAHA_I18N = {
 "И снова":["And again","Ва боз"],
 "«Какая же вы молодец! Я не перестаю плакать… Это вот настоящая любовь — как он любил маму».":["“You're amazing! I can't stop crying… This is real love — how he loved his mother.”","«Офарин ба шумо! Гиряам бас намешавад… Ин аст муҳаббати ҳақиқӣ — чӣ гуна ӯ модарашро дӯст медошт»."],
 "В день юбилея":["On the anniversary day","Дар рӯзи ҷашн"],
-"«Не могу слов подобрать… Этот ролик — весь зал плакал».":["“I can't find the words… The whole hall cried at this film.”","«Калима ёфта наметавонам… Тамоми толор гиря кард»."],
+"«Не могу слов подобрать… Этот ролик… весь зал плакал».":["“I can't find the words… The whole hall cried at this film.”","«Калима ёфта наметавонам… Тамоми толор гиря кард»."],
 "Эта правдивая история, я её с детства слышала. Прекрасно сняли.":["This is a true story, I've heard it since childhood. Beautifully filmed.","Ин қиссаи ҳақиқист, аз кӯдакӣ шунидаам. Аъло сохтаед."],
 "Ты смогла оживить мудрость Афанди для нашего поколения. Это талант. Очень горжусь тобой, ты настоящий креатор! Ждём твой следующий фильм!":["You brought Afandi's wisdom to life for our generation. That's talent. So proud of you, you're a true creator! Waiting for your next film!","Ту ҳикмати Афандиро барои насли мо зинда кардӣ. Ин истеъдод аст. Бо ту фахр мекунам, ту эҷодкори ҳақиқӣ ҳастӣ! Филми навбатиатро интизорем!"],
 "«Тепло от свечи»":["“The Warmth of a Candle”","«Гармии шамъ»"],
@@ -543,6 +543,14 @@ window.MAHA_I18N = {
 "Сайт, на котором вы сейчас находитесь. Здесь я объединила услуги, портфолио и кейсы. Сайт можно открыть на русском, таджикском и английском. Обсудить проект можно в WhatsApp.":["The website you are on right now. It brings together services, portfolio and case studies. It opens in Russian, Tajik and English. You can discuss a project on WhatsApp.","Сайте, ки шумо ҳоло дар он ҳастед. Дар ин ҷо хизматрасониҳо, портфолио ва кейсҳоро якҷо кардам. Сайтро бо забонҳои русӣ, тоҷикӣ ва англисӣ кушодан мумкин аст. Лоиҳаро дар WhatsApp муҳокима кардан мумкин аст."],
 "MAHA Studio — многостраничное портфолио":["MAHA Studio — a multi-page portfolio","MAHA Studio — портфолиои серсаҳифа"],
 "Посмотреть демо":["View the demo","Деморо дидан"],
+"Оформить пробный заказ":["Place a test order","Фармоиши озмоишӣ диҳед"],
+"Печём каждое утро. Самовывоз и доставка с 8:00 до 20:00":["We bake every morning. Pickup and delivery from 8:00 to 20:00","Ҳар саҳар нон мепазем. Бурдан ва расонидан аз 8:00 то 20:00"],
+"Прайс-лист детского отделения":["Price list for a children's department","Нархномаи шӯъбаи кӯдакона"],
+"Сеть клиник · Москва":["Clinic chain · Moscow","Шабакаи клиникаҳо · Маскав"],
+"Попробовать самовывоз к 11:00":["Try pickup at 11:00","Гирифтан то соати 11:00-ро санҷед"],
+"до готового":["to the finished work","то натиҷаи тайёр"],
+"языка перевода и озвучки":["languages for translation and dubbing","забон барои тарҷума ва дубляж"],
+"Клип · с @bobonazarov_fb":["Music video · with @bobonazarov_fb","Клип · бо @bobonazarov_fb"],
 "Кутюр в цветах флага":["Couture in the colours of the flag","Кутюр бо рангҳои парчам"],
 "Шлейф в цветах флага":["A train in the colours of the flag","Дунбола бо рангҳои парчам"],
 "Флаг и драпировка":["Flag and drapery","Парчам ва драпировка"],
@@ -967,7 +975,7 @@ window.MAHA_I18N = {
 
 (function(){
   var D=window.MAHA_I18N||{}, nodes=[];
-  function norm(s){ return s.replace(/\s+/g,' ').trim(); }
+  function norm(s){ return s.replace(/\u2060/g,'').replace(/\u2011/g,'-').replace(/\s+/g,' ').trim(); }
   var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null);
   var n; while(n=w.nextNode()){ var p=n.parentElement; if(!p||p.closest('script,style,svg,[data-noi18n]')) continue; var k=norm(n.nodeValue); if(k && D[k]) nodes.push({n:n,ru:n.nodeValue,k:k}); }
   var ph=[].slice.call(document.querySelectorAll('[placeholder]')).filter(function(e){ return D[norm(e.getAttribute('placeholder'))]; }).map(function(e){ return {e:e,ru:e.getAttribute('placeholder')}; });

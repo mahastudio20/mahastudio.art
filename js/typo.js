@@ -9,6 +9,8 @@ window.MAHA_TYPO=function(){
     s=s.replace(reWord,function(m,a,b){ return a+b+' '; }).replace(reWord,function(m,a,b){ return a+b+' '; });
     s=s.replace(/ (—|–)/g,' $1');
     s=s.replace(/(\d) (млн|тыс|смн|с|лет|кадр|%|M|K)/g,'$1 $2');
+    s=s.replace(/(\d)\s?([–-])\s?(\d)/g,'$1\u2060$2\u2060$3');
+    s=s.replace(/(^|[^A-Za-zА-Яа-яЁё])(AI|3D|TV|ТВ)-(?=[A-Za-zА-Яа-яЁё])/g,'$1$2\u2011');
     if(s!==o) n.nodeValue=s;
   });
 };

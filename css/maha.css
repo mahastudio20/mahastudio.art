@@ -1030,3 +1030,6 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 .dock{transform:none!important}
 @media (max-width:760px){body{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}}
 @media (max-width:760px){.hero{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:960px){.bento .b-3d .b-img{min-height:0!important;aspect-ratio:4/5;flex:none}}
+@media (max-width:760px){.hero h1{margin-bottom:14px}}
+@media (max-width:760px){.hero h1 + .sub{margin-top:22px}}

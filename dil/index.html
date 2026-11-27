@@ -191,7 +191,7 @@ button{font:inherit;color:inherit}
 .batch-btns{grid-column:1/-1;padding-left:0;display:grid;grid-template-columns:repeat(2,max-content);gap:8px}
 .batch-go{min-height:44px;padding:10px 16px;line-height:1.2;text-align:center}
 .batch-btns .batch-go:first-child{background:#E2C48F;color:var(--crust)}
-@media (max-width:560px){.batch{max-width:none}.batch-btns{grid-template-columns:minmax(0,1fr)}.batch-go{width:100%;white-space:normal}.end .ctas{display:grid;grid-template-columns:minmax(0,1fr)}.end .ctas .btn{justify-content:center;width:100%}}
+@media (max-width:560px){.hero{min-height:0}.hero-in{padding-block:44px 28px}.hero p.lead{margin:14px 0 0}.batch{margin-top:20px}.batch{max-width:none}.batch-btns{grid-template-columns:minmax(0,1fr)}.batch-go{width:100%;white-space:normal}.end .ctas{display:grid;grid-template-columns:minmax(0,1fr)}.end .ctas .btn{justify-content:center;width:100%}}
 .hchat{display:flex;align-items:center;gap:8px;margin-left:auto;font:600 13px/1 var(--f-body);color:var(--bark)}
 .hchat span{margin-right:4px;white-space:nowrap}
 .hchat a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--flour);color:var(--anor);text-decoration:none;transition:background .2s,color .2s}
@@ -325,8 +325,8 @@ body.co-lock{overflow:hidden}
     <div class="wrap hero-in">
       <p class="eyebrow">Кондитерская · Душанбе</p>
       <h1>Французская выпечка <em>с таджикским сердцем</em></h1>
-      <p class="lead">Круассаны на сливочном масле, тарты и торты с фисташкой, инжиром, гранатом и горным мёдом. Печём каждое утро.</p>
-      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны в 15:00</b><span>Новый противень каждый час, с 8:00 до 20:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
+      <p class="lead">Круассаны на сливочном масле, тарты и торты с фисташкой, инжиром, гранатом и горным мёдом.</p>
+      <div class="batch" aria-live="polite"><i class="dot" aria-hidden="true"></i><div><b id="nextBatch">Свежие круассаны с 8 утра</b><span>Печём каждое утро. Самовывоз и доставка с 8:00 до 20:00</span></div><div class="batch-btns"><button type="button" class="batch-go" data-order-time>Забрать к нужному времени</button><button type="button" class="batch-go" data-order-delivery>Доставка по Душанбе</button></div></div>
     </div>
   </section>
 
@@ -497,11 +497,8 @@ body.co-lock{overflow:hidden}
   // next croissant batch: every hour on the hour, 8:00–20:00 Dushanbe time (UTC+5)
   var el=document.getElementById('nextBatch');
   function upd(){
-    var now=new Date(), h=(now.getUTCHours()+5)%24, m=now.getUTCMinutes();
-    var next = m===0 ? h : h+1;
-    if(h<8) el.textContent='Свежие круассаны с 8 утра';
-    else if(next>20) el.textContent='Завтра свежие круассаны с 8 утра';
-    else el.textContent='Свежие круассаны в '+next+':00';
+    var now=new Date(), h=(now.getUTCHours()+5)%24;
+    el.textContent = h>=21 ? 'Завтра свежие круассаны с 8 утра' : 'Свежие круассаны с 8 утра';
   }
   upd(); setInterval(upd,60000);
   var bar=document.querySelector('.mbar'), heroVis=true;
@@ -509,7 +506,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=13"></script>
+<script src="checkout.js?v=15"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){
