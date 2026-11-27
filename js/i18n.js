@@ -543,6 +543,8 @@ window.MAHA_I18N = {
 "Сайт, на котором вы сейчас находитесь. Здесь я объединила услуги, портфолио и кейсы. Сайт можно открыть на русском, таджикском и английском. Обсудить проект можно в WhatsApp.":["The website you are on right now. It brings together services, portfolio and case studies. It opens in Russian, Tajik and English. You can discuss a project on WhatsApp.","Сайте, ки шумо ҳоло дар он ҳастед. Дар ин ҷо хизматрасониҳо, портфолио ва кейсҳоро якҷо кардам. Сайтро бо забонҳои русӣ, тоҷикӣ ва англисӣ кушодан мумкин аст. Лоиҳаро дар WhatsApp муҳокима кардан мумкин аст."],
 "MAHA Studio — многостраничное портфолио":["MAHA Studio — a multi-page portfolio","MAHA Studio — портфолиои серсаҳифа"],
 "Посмотреть демо":["View the demo","Деморо дидан"],
+"Современный крой":["Modern cut","Буриши муосир"],
+"Скульптурный силуэт":["Sculptural silhouette","Силуэти ҳайкалмонанд"],
 "Всё делаю сама, без съёмочной группы, актёров, 3D-студии и композитора.":["I do everything myself, without a film crew, actors, a 3D studio or a composer.","Ҳамаашро худам мекунам, бе гурӯҳи наворбардорӣ, актёрҳо, студияи 3D ва композитор."],
 "Перевожу и озвучиваю мультфильмы, фильмы и сериалы на таджикский, русский, английский и узбекский, с синхронизацией губ.":["I translate and dub cartoons, films and series into Tajik, Russian, English and Uzbek, with lip sync.","Мултфилмҳо, филмҳо ва силсилаҳоро ба тоҷикӣ, русӣ, англисӣ ва ӯзбекӣ тарҷума ва овоздиҳӣ мекунам, бо ҳамоҳангии лаб."],
 "Логотип, брендбук, стиль ресторана, меню, презентации, печать, открытки-приглашения.":["Logo, brand book, restaurant identity, menus, presentations, print, invitation cards.","Логотип, брендбук, услуби тарабхона, меню, презентатсияҳо, чоп, кортҳои даъватнома."],

@@ -8,7 +8,7 @@
     med:{n:'Медовик с орехом',p:28,img:'img/t_medovik.jpg'},
     cro:{n:'Круассан',p:14,cro:1,img:'img/t_cro2.jpg'},
     pan:{n:'Пан-о-шоколя',p:18},
-    bun:{n:'Булочка с кардамоном',p:16},
+    bun:{n:'Кардамоновая булочка с урюком',p:16},
     cap:{n:'Капучино',p:22}
   };
   var SIZES=[{k:'1',n:'1 кг',p:220,d:'6–8 гостей'},{k:'1.5',n:'1,5 кг',p:320,d:'10–12 гостей'},{k:'2',n:'2 кг',p:420,d:'14–16 гостей'}];
@@ -65,7 +65,7 @@
   function renderBadges(){
     var c=count(); window.__dilCount=c;
     $$('[data-cart-count]').forEach(function(b){ b.textContent=c; b.hidden=!c; });
-    var ml=$('[data-mbar-label]'); if(ml) ml.textContent=c? 'Корзина · '+c+' шт · '+money(subtotal()) : 'Заказать: выпечка и торты';
+    var ml=$('[data-mbar-label]'); if(ml) ml.textContent=c? 'Корзина · '+c+' шт · '+money(subtotal()) : 'Заказать выпечку или торт';
     if(window.__dilBar) window.__dilBar();
   }
 

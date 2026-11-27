@@ -667,7 +667,7 @@ body.mm-lock{overflow:hidden}
 .phero.split h1{max-width:12ch}
 @media (max-width:960px){.phero.split{grid-template-columns:minmax(0,1fr)}}
 .phero-reel{position:relative;display:block;width:100%;max-width:440px;justify-self:end;aspect-ratio:9/16;max-height:74svh;border:0;padding:0;border-radius:3px;overflow:hidden;background:var(--cocoa);cursor:pointer;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
-.phero-reel video{width:100%;height:100%;object-fit:cover;display:block}
+.phero-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .phero-reel .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;display:grid;place-items:center}
 .phero-reel .pl svg{width:22px;height:22px;fill:var(--cream)}
 .phero-reel .label{position:absolute;left:14px;bottom:14px;color:var(--cream);background:rgba(21,16,13,.6);padding:8px 12px;border-radius:99px}
@@ -1033,3 +1033,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 @media (max-width:960px){.bento .b-3d .b-img{min-height:0!important;aspect-ratio:4/5;flex:none}}
 @media (max-width:760px){.hero h1{margin-bottom:14px}}
 @media (max-width:760px){.hero h1 + .sub{margin-top:22px}}
+/* contact row v2 */
+@media (min-width:961px){.contact .cgrid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px;margin-inline:auto}}
+/* video fill v2 */
+.sx-media video,.phero-media video,.sc-img video,.circle video,.srow-img video{position:absolute;inset:0}
