@@ -1037,3 +1037,11 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 @media (min-width:961px){.contact .cgrid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px;margin-inline:auto}}
 /* video fill v2 */
 .sx-media video,.phero-media video,.sc-img video,.circle video,.srow-img video{position:absolute;inset:0}
+/* video reviews v2 */
+.circle.vrev{cursor:pointer;display:block}
+.circle.vrev::after{display:none}
+.circle.vrev video{background:#15100D}
+.circle.vrev .cplay svg{width:38px;height:38px;padding:11px 9px 11px 13px;background:rgba(242,235,225,.88)}
+.vtag{position:absolute;left:50%;bottom:11%;transform:translateX(-50%);font-family:var(--f-sans,Inter),sans-serif;font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1;color:var(--cream);background:rgba(21,16,13,.72);padding:6px 9px;border-radius:99px;white-space:nowrap;pointer-events:none;transition:opacity .3s}
+.circle.vrev.playing .vtag{opacity:0}
+.circle.vrev:focus-visible{outline:2px solid var(--brass);outline-offset:4px}

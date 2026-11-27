@@ -143,7 +143,7 @@
     setTimeout(function(){ document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('rv-in'); el.classList.remove('rv'); }); }, 12000);
   }  if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target; if(e.isIntersecting){var p=v.play(); if(p&&p.catch)p.catch(function(){});} else v.pause();});},{threshold:.15});
-    document.querySelectorAll('video:not(.live)').forEach(function(v){ io.observe(v); });
+    document.querySelectorAll('video:not(.live)').forEach(function(v){ if(v.closest('.vrev')) return; io.observe(v); });
   }
 })();
 /* mobile menu (burger) */
@@ -217,4 +217,18 @@
   if(!h){ d.classList.add('on'); return; }
   function upd(){ d.classList.add('on'); }
   addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
+})();
+/* video reviews v2: play on tap */
+(function(){
+  document.querySelectorAll('.circle.vrev video').forEach(function(v){
+    v.addEventListener('ended',function(){ var c=v.closest('.circle'); c.classList.remove('playing'); v.currentTime=0; v.load(); });
+  });
+  document.addEventListener('click',function(e){
+    var c=e.target.closest && e.target.closest('.circle.vrev'); if(!c) return;
+    e.preventDefault(); var v=c.querySelector('video');
+    if(v.paused){
+      document.querySelectorAll('.circle.vrev.playing').forEach(function(o){ if(o!==c){ o.querySelector('video').pause(); o.classList.remove('playing'); } });
+      var p=v.play(); if(p&&p.catch) p.catch(function(){}); c.classList.add('playing');
+    } else { v.pause(); c.classList.remove('playing'); }
+  });
 })();
