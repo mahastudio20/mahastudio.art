@@ -339,16 +339,16 @@ body.co-lock{overflow:hidden}
         <p>Всё испекли сегодня утром. Цены в сомони. Добавьте в корзину и заберите с собой или закажите доставку.</p>
       </div>
       <div class="menu">
-        <article class="dish"><img src="img/croissant.jpg" alt="Круассан с фисташковым кремом" decoding="async"><div class="row"><h3>Фисташковый круассан</h3><span class="price">24 смн</span></div><p>Ламинированное тесто, 27 слоёв, крем из иранской фисташки.</p><div class="add" data-id="pist"></div></article>
+        <article class="dish"><img src="img/croissant.jpg" alt="Круассан с фисташковым кремом" decoding="async"><div class="row"><h3>Фисташковый круассан</h3><span class="price">24 смн</span></div><p>Слоёное тесто на сливочном масле, 27 слоёв, крем из иранской фисташки.</p><div class="add" data-id="pist"></div></article>
         <article class="dish"><img src="img/figtart.jpg" alt="Тарт со свежим инжиром" decoding="async"><div class="row"><h3>Тарт с инжиром</h3><span class="price">32 смн</span></div><p>Миндальный крем, свежий инжир, горный мёд и фисташка.</p><div class="add" data-id="fig"></div></article>
         <article class="dish"><img src="img/medovik.jpg" alt="Кусок медовика с грецким орехом" decoding="async"><div class="row"><h3>Медовик с орехом</h3><span class="price">28 смн</span></div><p>Восемь коржей на горном мёде, сметанный крем, грецкий орех.</p><div class="add" data-id="med"></div></article>
       </div>
       <div class="breads">
-        <div><h3>К утреннему кофе</h3><p class="note">Каждое утро в 6:00 ставим тесто, в 8:00 открываем двери.</p></div>
+        <div><h3>К утреннему кофе</h3><p class="note">В 6:00 ставим в печь первые круассаны, в 8:00 открываем двери.</p></div>
         <ul class="list">
           <li><b>Пан-о-шоколя</b><i>бельгийский шоколад</i><span class="fill"></span><span class="price">18 смн</span><span class="add mini" data-id="pan"></span></li>
           <li><b>Булочка с кардамоном</b><i>и урюком</i><span class="fill"></span><span class="price">16 смн</span><span class="add mini" data-id="bun"></span></li>
-          <li><b>Капучино</b><i>на коровьем или овсяном</i><span class="fill"></span><span class="price">22 смн</span><span class="add mini" data-id="cap"></span></li>
+          <li><b>Капучино</b><i>на обычном или овсяном молоке</i><span class="fill"></span><span class="price">22 смн</span><span class="add mini" data-id="cap"></span></li>
         </ul>
       </div>
     </div>
@@ -363,7 +363,7 @@ body.co-lock{overflow:hidden}
         <ol class="steps">
           <li><div><b>Выберите повод и вкус</b>Свадьба, юбилей, день рождения или просто так.</div></li>
           <li><div><b>Согласуем дизайн</b>Пришлём эскиз в WhatsApp в течение часа.</div></li>
-          <li><div><b>Заберите сами или мы привезём</b>Доставка по Душанбе в холодильной машине.</div></li>
+          <li><div><b>Заберите сами или мы привезём</b>Привезём по Душанбе в машине с холодильником.</div></li>
         </ol>
         <form id="order" class="cakecfg" novalidate>
           <p class="demo">Демо-заказ</p>
@@ -398,7 +398,7 @@ body.co-lock{overflow:hidden}
 <footer class="end">
   <div class="wrap">
     <p class="eyebrow">Ждём вас</p>
-    <h2>Назовите время, и горячие круассаны будут ждать вас</h2>
+    <h2>Назовите время, и свежие круассаны будут ждать вас</h2>
     <div class="ctas"><button type="button" class="btn fill" data-order-time>Забрать к нужному времени</button><a class="btn ghost" href="#cakes">Заказать торт</a></div>
     <p class="demo-note">Это сайт-концепт кондитерской Dil. Телефон демонстрационный, а кнопки WhatsApp и Telegram в демо открывают чат с MAHA Studio. На настоящем сайте они будут вести в чат кондитерской.</p>
   </div>
@@ -424,7 +424,7 @@ body.co-lock{overflow:hidden}
           <p class="co-sub">Добавьте выпечку из меню или попробуйте готовый демо-сценарий:</p>
         </div>
         <ul class="co-items" data-items></ul>
-        <div class="co-tot" data-subtotal-row hidden><span>Итого за товары</span><b data-subtotal></b></div><p class="co-hint co-next">Дальше выберите самовывоз или доставку, дату и ко скольки приготовить.</p>
+        <div class="co-tot" data-subtotal-row hidden><span>Итого за товары</span><b data-subtotal></b></div><p class="co-hint co-next">Дальше выберите самовывоз или доставку, дату и время.</p>
         <div class="co-scen"><p class="co-sub">Демо-сценарии</p><div class="co-scen-b"><button type="button" data-scen="pickup">4 круассана к 11:00</button><button type="button" data-scen="delivery">Доставка</button><button type="button" data-scen="cake">Торт с пожеланиями</button></div></div>
       </section>
 
@@ -506,7 +506,7 @@ body.co-lock{overflow:hidden}
   if(bar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ heroVis=es[0].isIntersecting; window.__dilBar(); }).observe(document.querySelector('.hero')); }
 })();
 </script>
-<script src="checkout.js?v=15"></script>
+<script src="checkout.js?v=16"></script>
 <script>
 // typography: keep short words with the next word, numbers with units, no line ends on a dash
 (function(){

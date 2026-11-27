@@ -100,7 +100,7 @@
     var days=''; for(var i=0;i<6;i++){ var L=dayLabel(i), dis=i<md; days+='<button type="button" data-day="'+i+'" aria-pressed="'+(i===st.day)+'"'+(dis?' disabled':'')+'><b>'+L.top+'</b><span>'+L.bot+'</span></button>'; }
     $('[data-dates]').innerHTML=days; $('[data-cake-note]').hidden=!hasCake();
     var sl=slots(); if(!sl.some(function(s){return s.k===st.time && slotOk(s,st.day);})){ var f=sl.filter(function(s){return slotOk(s,st.day);})[0]; st.time=f?f.k:''; }
-    $('[data-time-legend]').textContent=st.how==='pickup'?'Ко скольки приготовить?':'Интервал доставки';
+    $('[data-time-legend]').textContent=st.how==='pickup'?'К какому времени приготовить?':'Интервал доставки';
     $('[data-times]').innerHTML=sl.map(function(s){ var ok=slotOk(s,st.day); return '<button type="button" data-time="'+s.k+'" aria-pressed="'+(s.k===st.time)+'"'+(ok?'':' disabled')+'>'+s.k+'</button>'; }).join('') || '<p class="co-hint">На этот день свободного времени нет, выберите другую дату.</p>';
     ['name','phone','addr','note','wish','allergy'].forEach(function(k){ var i=$('[name="'+k+'"]',dlg); if(i && document.activeElement!==i) i.value=st[k]; });
     var cl=cakeLine(); $('[data-cake-block]').hidden=!cl;
