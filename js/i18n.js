@@ -543,6 +543,8 @@ window.MAHA_I18N = {
 "Сайт, на котором вы сейчас находитесь. Здесь я объединила услуги, портфолио и кейсы. Сайт можно открыть на русском, таджикском и английском. Обсудить проект можно в WhatsApp.":["The website you are on right now. It brings together services, portfolio and case studies. It opens in Russian, Tajik and English. You can discuss a project on WhatsApp.","Сайте, ки шумо ҳоло дар он ҳастед. Дар ин ҷо хизматрасониҳо, портфолио ва кейсҳоро якҷо кардам. Сайтро бо забонҳои русӣ, тоҷикӣ ва англисӣ кушодан мумкин аст. Лоиҳаро дар WhatsApp муҳокима кардан мумкин аст."],
 "MAHA Studio — многостраничное портфолио":["MAHA Studio — a multi-page portfolio","MAHA Studio — портфолиои серсаҳифа"],
 "Посмотреть демо":["View the demo","Деморо дидан"],
+"Вилла в скалах":["Villa in the rocks","Вилла дар миёни сангҳо"],
+"Гостиная с сюзане":["Living room with suzani","Меҳмонхона бо сӯзанӣ"],
 "Видеоотзыв":["Video review","Фикри видеоӣ"],
 "Современный крой":["Modern cut","Буриши муосир"],
 "Скульптурный силуэт":["Sculptural silhouette","Силуэти ҳайкалмонанд"],

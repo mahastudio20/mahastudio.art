@@ -1048,3 +1048,5 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 .circle.vrev:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
 /* about quote v2 */
 .psec .quote-xl{max-width:24ch;margin-inline:auto;text-align:center;text-wrap:balance}
+/* works captions v2 */
+.w-cap span{text-wrap:balance}
