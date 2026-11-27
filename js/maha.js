@@ -228,7 +228,7 @@
     e.preventDefault(); var v=c.querySelector('video');
     if(v.paused){
       document.querySelectorAll('.circle.vrev.playing').forEach(function(o){ if(o!==c){ o.querySelector('video').pause(); o.classList.remove('playing'); } });
-      var p=v.play(); if(p&&p.catch) p.catch(function(){}); c.classList.add('playing');
+      v.muted=false; var mp=document.getElementById('mp'); if(mp&&mp.pause) mp.pause(); var p=v.play(); if(p&&p.catch) p.catch(function(){}); c.classList.add('playing');
     } else { v.pause(); c.classList.remove('playing'); }
   });
 })();
