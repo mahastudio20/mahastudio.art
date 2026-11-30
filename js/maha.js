@@ -1,4 +1,4 @@
-﻿(function(){
+(function(){
   var nav=document.getElementById('nav');
   function onScroll(){ nav.classList.toggle('solid', window.scrollY>60); }
   window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
@@ -87,6 +87,33 @@
     },{passive:true});
     document.addEventListener('mouseleave',function(){ on=false; c.style.transform='translate3d('+x+'px,'+y+'px,0) scale(0)'; });
   })();
+  // page language for messenger drafts: /uz/ is always Uzbek, other pages follow the RU/TJ/EN switch
+  window.MAHA_PAGE_LANG=function(){ if(/^\/uz\//.test(location.pathname)) return 'uz'; var l=window.MAHA_LANG||'ru'; return /^(ru|en|tj)$/.test(l)?l:'ru'; };
+  window.MAHA_FORM_L={
+    ru:{hi:'Здравствуйте, Маха!', need:'Нужно: ', from:function(p){ return '(со страницы mahastudio.art'+p+')'; }},
+    en:{hi:'Hello, Maha!', need:'I need: ', from:function(p){ return '(from mahastudio.art'+p+')'; }},
+    tj:{hi:'Ассалому алейкум, Маха!', need:'Ба ман лозим: ', from:function(p){ return '(аз саҳифаи mahastudio.art'+p+')'; }},
+    uz:{hi:'Assalomu alaykum, Maha!', need:'Menga kerak: ', from:function(p){ return '(mahastudio.art'+p+' sahifasidan)'; }}
+  };
+  // ready-made WhatsApp texts in links: rewrite into the page language at the moment of the click
+  (function(){
+    var T={
+      'Здравствуйте, Маха! Хочу обсудить проект.':{ev:'',en:'Hello, Maha! I would like to discuss a project.',tj:'Ассалому алейкум, Маха! Мехоҳам дар бораи лоиҳа гуфтугӯ кунам.',uz:'Assalomu alaykum, Maha! Loyiha haqida gaplashmoqchiman.'},
+      'Здравствуйте, Маха! Хочу сайт.':{ev:'new_site',en:'Hello, Maha! I would like a website.',tj:'Ассалому алейкум, Маха! Ба ман сайт лозим.',uz:'Assalomu alaykum, Maha! Menga sayt kerak.'},
+      'Здравствуйте, Маха! Хочу обсудить сайт.':{ev:'new_site',en:'Hello, Maha! I would like to discuss a website.',tj:'Ассалому алейкум, Маха! Мехоҳам дар бораи сайт гуфтугӯ кунам.',uz:'Assalomu alaykum, Maha! Sayt haqida gaplashmoqchiman.'},
+      'Здравствуйте, Маха! Хочу обновить действующий сайт. Вот ссылка:':{ev:'update_site',sp:1,en:'Hello, Maha! I would like to update my current website. Here is the link:',tj:'Ассалому алейкум, Маха! Мехоҳам сайти ҳозираамро нав кунам. Ин пайванд:',uz:'Assalomu alaykum, Maha! Amaldagi saytni yangilamoqchiman. Mana havola:'}
+    };
+    document.addEventListener('click',function(e){
+      var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]'); if(!a) return;
+      var l=window.MAHA_PAGE_LANG(); var h=a.getAttribute('href'), i=h.indexOf('text=');
+      if(!a.hasAttribute('data-ru-href')){ if(i<0) return; a.setAttribute('data-ru-href',h); }
+      h=a.getAttribute('data-ru-href'); i=h.indexOf('text=');
+      var t=''; try{ t=decodeURIComponent(h.slice(i+5)).trim(); }catch(x){ return; }
+      var r=T[t]; if(!r) return;
+      if(r.ev && !a.getAttribute('data-ev')) a.setAttribute('data-ev', r.ev==='new_site'?'new_site':'update_site');
+      a.setAttribute('href', l==='ru'?h : h.slice(0,i+5)+encodeURIComponent(r[l]+(r.sp?' ':'')));
+    },true);
+  })();
   // contact form: choose services and/or write a few words -> WhatsApp draft or Telegram (copied + opened).
   // Analytics gets only channel, page and service keys — never the visitor's text or contacts.
   (function(){
@@ -108,16 +135,20 @@
     chips.forEach(function(b){ if(b.getAttribute('data-svc')===pre) set(b,true); });
     if(txt) txt.addEventListener('input',function(){ err.hidden=true; });
     function picked(){ return chips.filter(function(b){ return b.classList.contains('on'); }); }
+    // the draft is written in the language of the open page; the visitor's own words go as typed
+    function clean(s){ return s.replace(/[ ⁠]/g,' ').replace(/‑/g,'-').replace(/\s+/g,' ').trim(); }
     function message(){
-      var need=picked().map(function(b){ return b.getAttribute('data-ru'); }).join(', ');
+      var L=window.MAHA_FORM_L[window.MAHA_PAGE_LANG()];
+      var need=picked().map(function(b){ return clean(b.textContent); }).join(', ');
       var own=txt?txt.value.trim():'';
       if(!need && !own){ err.hidden=false; (txt||f).focus(); return null; }
-      var m='Здравствуйте, Маха!'; if(need) m+='\nНужно: '+need+'.'; if(own) m+='\n'+own;
-      m+='\n(со страницы mahastudio.art'+p+')'; return m;
+      var m=L.hi; if(need) m+='\n'+L.need+need+'.'; if(own) m+='\n'+own;
+      m+='\n'+L.from(p); return m;
     }
+    // one event per click: whatsapp_click / telegram_click (the same names the links use)
     function track(ch){ if(typeof window.gtag!=='function') return; var svc=picked().map(function(b){ return b.getAttribute('data-svc'); }).join(',');
-      var prm={channel:ch, page_path:p, service:svc||'text_only', button_location:'contact_form'};
-      window.gtag('event','form_'+ch,prm); window.gtag('event',ch+'_click',prm); }
+      var prm={channel:ch, page_path:p, page_lang:window.MAHA_PAGE_LANG(), service:svc||'text_only', button_location:'contact_form'};
+      window.gtag('event',ch+'_click',prm); }
     function done(){ ok.hidden=false; err.hidden=true; }
     f.addEventListener('submit',function(e){ e.preventDefault(); var m=message(); if(!m) return; track('whatsapp');
       window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank','noopener'); ok.textContent=window.MAHA_T?window.MAHA_T('Отправьте сообщение в чате.'):'Отправьте сообщение в чате.'; done(); });
