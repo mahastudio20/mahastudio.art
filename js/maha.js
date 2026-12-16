@@ -131,7 +131,8 @@
     else if(/^\/services\/music\//.test(p)) pre='music';
     else if(/^\/services\/3d\/|^\/works\/sherozi\//.test(p)) pre='3d';
     else if(/^\/brand/.test(p)) pre='design';
-    else if(/^\/works\/jubilee\//.test(p)) pre='video';
+    else if(/^\/works\/jubilee\/|^\/services\/family\//.test(p)) pre='video';
+    else if(/^\/services\/marketplace\//.test(p)) pre='design';
     chips.forEach(function(b){ if(b.getAttribute('data-svc')===pre) set(b,true); });
     if(txt) txt.addEventListener('input',function(){ err.hidden=true; });
     function picked(){ return chips.filter(function(b){ return b.classList.contains('on'); }); }
@@ -203,7 +204,7 @@
 (function(){
   function ga(){ if(typeof window.gtag==='function') window.gtag.apply(null,arguments); }
   function where(a){ var s=a.closest('header,.mmenu,.dock,footer,#contact,.phero,.bigcta,.minicta,.upgrade,.examples,.cgrid,section'); if(!s) return 'page'; if(s.matches('header')) return 'header'; if(s.matches('.mmenu')) return 'mobile_menu'; if(s.matches('.dock')) return 'bottom_bar'; if(s.matches('footer')) return 'footer'; if(s.id==='contact'||s.matches('.cgrid')) return 'contact_block'; if(s.matches('.phero')) return 'first_screen'; if(s.matches('.bigcta,.minicta')) return 'cta_block'; if(s.matches('.upgrade')) return 'update_block'; if(s.matches('.examples')) return 'examples'; return s.id||'section'; }
-  function svcOf(pth){ return /^\/(sites|uz|dil)\//.test(pth)?'site':/^\/services\/video\/|^\/works\/(bihur|jubilee)\//.test(pth)?'video':/^\/services\/cartoons\//.test(pth)?'cartoon':/^\/services\/music\//.test(pth)?'music':/^\/services\/3d\/|^\/works\/sherozi\//.test(pth)?'3d':/^\/brand/.test(pth)?'design':'general'; }
+  function svcOf(pth){ return /^\/(sites|uz|dil)\//.test(pth)?'site':/^\/services\/video\/|^\/works\/(bihur|jubilee)\//.test(pth)?'video':/^\/services\/cartoons\//.test(pth)?'cartoon':/^\/services\/music\//.test(pth)?'music':/^\/services\/3d\/|^\/works\/sherozi\//.test(pth)?'3d':/^\/brand|^\/services\/marketplace\//.test(pth)?'design':/^\/services\/family\//.test(pth)?'video':'general'; }
   function intent(a,h){ var d=a.getAttribute('data-ev'); if(d) return d; var t=''; try{ t=decodeURIComponent((h.split('text=')[1]||'')).toLowerCase(); }catch(e){}
     if(/обновить|yangilamoqchiman/.test(t)) return 'update_site';
     if(/новый сайт|yangi sayt|хочу сайт|обсудить сайт|sayt haqida/.test(t)) return 'new_site';

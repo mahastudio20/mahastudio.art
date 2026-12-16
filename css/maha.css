@@ -1054,3 +1054,9 @@ footer .wrap{display:flex;flex-direction:column;align-items:center;text-align:ce
 /* range reel (Tashkent/Russia pages) */
 .phero.split .phero-media.range{aspect-ratio:4/5;width:100%;max-width:440px;margin:0 auto;justify-self:center;align-self:center}
 @media (max-width:760px){.phero.split .phero-media.range{max-width:none;margin-top:28px;aspect-ratio:4/5;order:2}}
+
+/* service pages: marketplace cards (16.12) */
+.svc-ex.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){.svc-ex.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+@media (max-width:560px){.svc-ex.four{gap:16px}.svc-ex.four figcaption b{font-size:19px}.svc-ex.four figcaption p{font-size:14px}}
+button.phero-media{display:block;width:100%}
