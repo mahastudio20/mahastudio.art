@@ -28,7 +28,10 @@
 - [Dil — сайт-концепт кондитерской с онлайн-заказом](https://mahastudio.art/dil/)
 
 ## Статьи
-- [Статьи о сайтах для бизнеса](https://mahastudio.art/articles/)
+- [Все статьи](https://mahastudio.art/articles/)
+- [Карточка на Wildberries и Ozon: почему на неё не нажимают](https://mahastudio.art/articles/kartochka-tovara-wildberries/)
+- [Рекламный ролик с нейросетью: когда он выглядит дорого, а когда дёшево](https://mahastudio.art/articles/reklamnyy-rolik-neyroset/)
+- [Фильм из фото на юбилей: почему истории важнее фотографий](https://mahastudio.art/articles/film-iz-foto-na-yubiley/)
 
 ## О Махе
 - [Обо мне](https://mahastudio.art/about/)
