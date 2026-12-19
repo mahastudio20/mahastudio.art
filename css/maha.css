@@ -1079,3 +1079,13 @@ button.phero-media{display:block;width:100%}
 @media (min-width:600px) and (max-width:960px){.phero.split .phero-reel{max-width:460px;justify-self:start}}
 .steps li{align-content:start}
 .nav .langlinks a,.mmenu .langlinks a{display:inline-block!important;width:auto;min-height:0;border:0;margin:0}
+/* home: developers */
+.zhk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(32px,4vw,56px)}
+.zhk .lede{margin-top:20px;max-width:34em}
+.zhk .tagrow{margin-top:26px}
+.zhk .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.zhk .phero-reel{max-width:400px}
+@media (max-width:1240px){.nav .side.left a.opt2{display:none}}
+@media (max-width:760px){.zhk{grid-template-columns:minmax(0,1fr)}.zhk .phero-reel{max-width:none;justify-self:stretch;aspect-ratio:4/5;max-height:none}.zhk .phero-reel video{object-position:50% 30%}.zhk .btns .btn{flex:1 1 100%;justify-content:center;text-align:center}}
+@media (min-width:1101px){.nav .side.left{gap:18px}.nav .side.left a{letter-spacing:.14em}}
+html[lang="tg"] .nav .side.left a[href="/articles/"],html[lang="uz"] .nav .side.left a[href="/articles/"]{display:none}
