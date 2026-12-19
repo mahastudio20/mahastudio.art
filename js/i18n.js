@@ -640,6 +640,43 @@ window.MAHA_I18N = {
 "о своём проекте?":["about your project?","дар бораи лоиҳаи худ?"],
 "Задать вопрос":["Ask a question","Савол додан"],
 "Полезно почитать:":["Worth reading:","Хондани муфид:"],
+"Визуализация и ролики":["Visualization and video","Визуализатсия ва роликҳо"],
+"для жилых комплексов":["for residential complexes","барои маҷмааҳои истиқоматӣ"],
+"Пришлите проектные изображения, чертежи или эскиз. Я сделаю ролик, в котором покупатели увидят готовый дом, двор и вид с террасы ещё до начала стройки.":["Send me your renders, drawings or a sketch. I will make a film where buyers see the finished building, the courtyard and the view from the terrace before construction starts.","Тасвирҳои лоиҳа, нақшаҳо ё эскизро фиристед. Ман ролике месозам, ки дар он харидорон хонаи тайёр, ҳавлӣ ва манзараи аз айвонро ҳанӯз пеш аз оғози сохтмон мебинанд."],
+"Что вы получите":["What you get","Шумо чӣ мегиред"],
+"Один проект,":["One project,","Як лоиҳа,"],
+"все нужные форматы":["every format you need","ҳамаи форматҳои зарурӣ"],
+"Главный ролик":["Main film","Ролики асосӣ"],
+"Дом, двор, интерьеры и жизнь внутри. Для сайта, офиса продаж и презентаций.":["The building, the courtyard, the interiors and life inside. For your website, sales office and presentations.","Хона, ҳавлӣ, интерйерҳо ва зиндагии дохили он. Барои сайт, дафтари фурӯш ва муаррифиҳо."],
+"Вертикальные видео":["Vertical videos","Видеоҳои амудӣ"],
+"Короткие версии для Reels, TikTok и Shorts, чтобы о доме узнавали с телефона.":["Short versions for Reels, TikTok and Shorts, so people discover the project on their phones.","Нусхаҳои кӯтоҳ барои Reels, TikTok ва Shorts, то мардум дар бораи хона аз телефон огоҳ шаванд."],
+"Если готовых изображений нет, сделаю первые по чертежу или эскизу.":["No renders yet? I create the first images from a drawing or a sketch.","Агар тасвирҳои тайёр набошанд, аввалинашро аз рӯи нақша ё эскиз месозам."],
+"Музыка и звук":["Music and sound","Мусиқӣ ва садо"],
+"Музыку пишу сама и добавляю звуки улицы, двора и огня в очаге.":["I write the music myself and add the sounds of the street, the courtyard and the fireplace.","Мусиқиро худам менависам ва садои кӯча, ҳавлӣ ва оташи оташдонро илова мекунам."],
+"Застройщик передал проектные изображения. Я оживила их и сделала широкоформатный ролик и видео для Reels. Слова застройщика: «На участке ещё нет даже котлована, а мы уже показываем покупателям готовый дом».":["The developer gave me the project images. I brought them to life and made a widescreen film and a video for Reels. In the developer's words: “There isn't even a foundation pit on the site yet, and we are already showing buyers the finished building.”","Сохтмончӣ тасвирҳои лоиҳаро дод. Ман ба онҳо ҷон бахшидам ва ролики васеъэкран ва видео барои Reels сохтам. Суханони сохтмончӣ: «Дар қитъа ҳанӯз ҳатто чуқурии таҳкурсӣ нест, вале мо аллакай ба харидорон хонаи тайёрро нишон медиҳем»."],
+"Дома":["Houses","Хонаҳо"],
+"и интерьеры":["and interiors","ва интерйерҳо"],
+"до готового ролика":["to a finished film","то ролики тайёр"],
+"Материалы":["Materials","Мавод"],
+"Вы присылаете изображения, планы или эскиз и рассказываете, для кого этот дом.":["You send renders, plans or a sketch and tell me who the homes are for.","Шумо тасвирҳо, нақшаҳо ё эскизро мефиристед ва мегӯед, ки ин хона барои кист."],
+"Раскадровка":["Storyboard","Нақшаи кадрҳо"],
+"Продумываю, что увидит покупатель в каждом кадре. Вы утверждаете план до начала работы.":["I plan what buyers will see, shot by shot. You approve it before production starts.","Фикр мекунам, ки харидор дар ҳар кадр чиро мебинад. Шумо нақшаро пеш аз оғози кор тасдиқ мекунед."],
+"Ролик":["Film","Ролик"],
+"Создаю сцены и сверяю с проектом этажи, окна и фасад.":["I create the scenes and check the floors, windows and facade against your project.","Саҳнаҳоро месозам ва ошёнаҳо, тирезаҳо ва намои биноро бо лоиҳа муқоиса мекунам."],
+"Вы получаете файлы для сайта, соцсетей и офиса продаж.":["You receive files for your website, social media and sales office.","Шумо файлҳоро барои сайт, шабакаҳои иҷтимоӣ ва дафтари фурӯш мегиред."],
+"Что нужно прислать?":["What do I need to send?","Чиро бояд фиристод?"],
+"Лучше всего начать с проектных изображений дома. Пригодятся планировки и фото участка. Если есть только эскиз, начну с визуализации.":["The best start is renders or other images of the project. Floor plans and a photo of the site also help. If you only have a sketch, I begin with the visualization.","Беҳтараш аз тасвирҳои лоиҳавии хона сар кардан аст. Нақшаи хонаҳо ва акси қитъа низ ба кор меоянд. Агар танҳо эскиз бошад, аз визуализатсия сар мекунам."],
+"Дом в ролике будет таким же, как в проекте?":["Will the building in the film match our project?","Хона дар ролик ҳамон тавр мешавад, ки дар лоиҳа аст?"],
+"Да, это я проверяю в первую очередь: число этажей, окна, фасад и материалы. Ключевые кадры показываю вам до того, как сделаю ролик.":["Yes, that is what I check first: the number of floors, the windows, the facade and the materials. You see the key images before I make the film.","Бале, инро пеш аз ҳама месанҷам: шумораи ошёнаҳо, тирезаҳо, намои бино ва мавод. Кадрҳои асосиро пеш аз сохтани ролик ба шумо нишон медиҳам."],
+"Это обычная 3D-анимация?":["Is this classic 3D animation?","Ин аниматсияи муқаррарии 3D аст?"],
+"Нет. Я работаю с ИИ и вашими проектными изображениями, поэтому строить полную 3D-модель комплекса не нужно. Такой ролик подходит для рекламы и презентаций, но не заменяет рабочие чертежи.":["No. I work with AI and your project images, so there is no need to build a full 3D model of the complex. That makes it a good fit for advertising and presentations. It does not replace technical drawings.","Не. Ман бо зеҳни сунъӣ ва тасвирҳои лоиҳаи шумо кор мекунам, барои ҳамин сохтани модели пурраи 3D-и маҷмаа лозим нест. Чунин ролик барои реклама ва муаррифӣ мувофиқ аст, вале ҷои нақшаҳои кориро намегирад."],
+"Вы работаете с застройщиками из других городов и стран?":["Do you work with developers in other cities and countries?","Шумо бо сохтмончиёни шаҳрҳо ва кишварҳои дигар кор мекунед?"],
+"Да. Я живу в Душанбе и работаю онлайн. Всё обсуждаем в WhatsApp или Telegram.":["Yes. I live in Dushanbe and work online. We discuss everything in WhatsApp or Telegram.","Бале. Ман дар Душанбе зиндагӣ мекунам ва онлайн кор мекунам. Ҳамаашро дар WhatsApp ё Telegram муҳокима мекунем."],
+"Сколько стоит ролик для ЖК?":["How much does a film for a residential complex cost?","Ролик барои маҷмааи истиқоматӣ чанд пул аст?"],
+"Цена зависит от длины ролика и материалов, которые у вас уже есть. Расскажите о проекте, и я назову её в течение дня.":["It depends on the length of the film and the materials you already have. Tell me about the project and I will send you a price within a day.","Нарх аз дарозии ролик ва маводе, ки шумо доред, вобаста аст. Дар бораи лоиҳа нақл кунед, ва ман дар давоми як рӯз нархро мегӯям."],
+"Пришлите одно изображение вашего проекта, и я расскажу, как показать его в ролике.":["Send one image of your project, and I will tell you how to show it in a film.","Як тасвири лоиҳаи худро фиристед, ва ман мегӯям, ки онро дар ролик чӣ тавр нишон додан мумкин аст."],
+"Пример ролика для жилого дома":["Residential building: sample film","Намунаи ролик барои бинои истиқоматӣ"],
+"ЖК «Шерози», широкоформатный ролик":["Sherozi residential complex: widescreen film","Маҷмааи «Шерозӣ», ролики васеъэкран"],
 "Карточка на Wildberries:":["Wildberries product card:","Корти маҳсулот дар Wildberries:"],
 "почему на неё не нажимают":["why nobody clicks it","чаро онро пахш намекунанд"],
 "Фильм из фото на юбилей:":["A film from photos for an anniversary:","Филм аз аксҳо барои солгард:"],
@@ -1167,8 +1204,12 @@ window.MAHA_I18N = {
     window.MAHA_LANG=l; if(window.MAHA_TYPO) window.MAHA_TYPO();
     try{ localStorage.setItem('maha_lang',l); }catch(e){}
   }
-  btns.forEach(function(b){ b.addEventListener('click',function(){ set(b.getAttribute('data-l')); }); });
+  var fix=document.body.getAttribute('data-fixlang'), enp=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  function keep(l){ try{ localStorage.setItem('maha_lang',l); }catch(e){} }
+  function enGo(){ keep('en'); location.assign(new URL(enp.href).pathname); }
+  btns.forEach(function(b){ b.addEventListener('click',function(){ var l=b.getAttribute('data-l'); if(l==='en'&&enp&&!fix) enGo(); else set(l); }); });
+  if(fix){ window.MAHA_LANG=fix; document.addEventListener('click',function(e){ var a=e.target.closest&&e.target.closest('a[href^="/"]'); if(a) keep(a.getAttribute('hreflang')==='ru'?'ru':fix); },true); }
   var saved='ru'; try{ saved=localStorage.getItem('maha_lang')||'ru'; }catch(e){}
-  if(saved!=='ru') set(saved);
+  if(document.body.hasAttribute('data-noi18n')) {} else if(saved==='en' && enp) enGo(); else if(saved!=='ru') set(saved);
   window.MAHA_T=function(s){ var l=window.MAHA_LANG||'ru'; if(l==='ru'||!D[norm(s)]) return s; return D[norm(s)][l==='en'?0:1]||s; };
 })();

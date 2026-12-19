@@ -88,7 +88,7 @@
     document.addEventListener('mouseleave',function(){ on=false; c.style.transform='translate3d('+x+'px,'+y+'px,0) scale(0)'; });
   })();
   // page language for messenger drafts: /uz/ is always Uzbek, other pages follow the RU/TJ/EN switch
-  window.MAHA_PAGE_LANG=function(){ if(/^\/uz\//.test(location.pathname)) return 'uz'; var l=window.MAHA_LANG||'ru'; return /^(ru|en|tj)$/.test(l)?l:'ru'; };
+  window.MAHA_PAGE_LANG=function(){ if(/^\/uz\//.test(location.pathname)) return 'uz'; if(/^\/en\//.test(location.pathname)) return 'en'; var l=window.MAHA_LANG||'ru'; return /^(ru|en|tj)$/.test(l)?l:'ru'; };
   window.MAHA_FORM_L={
     ru:{hi:'Здравствуйте, Маха!', need:'Нужно: ', from:function(p){ return '(со страницы mahastudio.art'+p+')'; }},
     en:{hi:'Hello, Maha!', need:'I need: ', from:function(p){ return '(from mahastudio.art'+p+')'; }},
@@ -129,7 +129,7 @@
     else if(/^\/services\/video\/|^\/works\/bihur\//.test(p)) pre='video';
     else if(/^\/services\/cartoons\//.test(p)) pre='cartoon';
     else if(/^\/services\/music\//.test(p)) pre='music';
-    else if(/^\/services\/3d\/|^\/works\/sherozi\//.test(p)) pre='3d';
+    else if(/^\/services\/3d\/|^\/works\/sherozi\/|^\/en\/architectural/.test(p)) pre='3d';
     else if(/^\/brand/.test(p)) pre='design';
     else if(/^\/works\/jubilee\/|^\/services\/family\//.test(p)) pre='video';
     else if(/^\/services\/marketplace\//.test(p)) pre='design';
@@ -204,7 +204,7 @@
 (function(){
   function ga(){ if(typeof window.gtag==='function') window.gtag.apply(null,arguments); }
   function where(a){ var s=a.closest('header,.mmenu,.dock,footer,#contact,.phero,.bigcta,.minicta,.upgrade,.examples,.cgrid,section'); if(!s) return 'page'; if(s.matches('header')) return 'header'; if(s.matches('.mmenu')) return 'mobile_menu'; if(s.matches('.dock')) return 'bottom_bar'; if(s.matches('footer')) return 'footer'; if(s.id==='contact'||s.matches('.cgrid')) return 'contact_block'; if(s.matches('.phero')) return 'first_screen'; if(s.matches('.bigcta,.minicta')) return 'cta_block'; if(s.matches('.upgrade')) return 'update_block'; if(s.matches('.examples')) return 'examples'; return s.id||'section'; }
-  function svcOf(pth){ return /^\/(sites|uz|dil)\//.test(pth)?'site':/^\/services\/video\/|^\/works\/(bihur|jubilee)\//.test(pth)?'video':/^\/services\/cartoons\//.test(pth)?'cartoon':/^\/services\/music\//.test(pth)?'music':/^\/services\/3d\/|^\/works\/sherozi\//.test(pth)?'3d':/^\/brand|^\/services\/marketplace\//.test(pth)?'design':/^\/services\/family\//.test(pth)?'video':'general'; }
+  function svcOf(pth){ return /^\/(sites|uz|dil)\//.test(pth)?'site':/^\/services\/video\/|^\/works\/(bihur|jubilee)\//.test(pth)?'video':/^\/services\/cartoons\//.test(pth)?'cartoon':/^\/services\/music\//.test(pth)?'music':/^\/services\/3d\/|^\/works\/sherozi\/|^\/en\/architectural/.test(pth)?'3d':/^\/brand|^\/services\/marketplace\//.test(pth)?'design':/^\/services\/family\//.test(pth)?'video':'general'; }
   function intent(a,h){ var d=a.getAttribute('data-ev'); if(d) return d; var t=''; try{ t=decodeURIComponent((h.split('text=')[1]||'')).toLowerCase(); }catch(e){}
     if(/обновить|yangilamoqchiman/.test(t)) return 'update_site';
     if(/новый сайт|yangi sayt|хочу сайт|обсудить сайт|sayt haqida/.test(t)) return 'new_site';
